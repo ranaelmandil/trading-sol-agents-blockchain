@@ -1,0 +1,3831 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-11-28T15:09:37.969166+00:00",
+    "data": {
+      "type": "GENESIS",
+      "message": "Debut du registre - simulation d investissement SOL/USDT"
+    },
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "5266797a21551cc6f4bc3e09620afab8da0adffeebbf8f454802d52701f937cf"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-11-28T15:09:37.986888+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 82.1681197565389,
+      "prix": 121.58,
+      "frais": 10.0,
+      "valeur_avant": 10000.0,
+      "valeur_apres": 9990.0,
+      "datetime": "2025-12-19 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005207443879194846,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "5266797a21551cc6f4bc3e09620afab8da0adffeebbf8f454802d52701f937cf",
+    "hash": "90b65ad5403a360e72108bb434f761547070d933c0149f2ac90f0954a1887813"
+  },
+  {
+    "index": 2,
+    "timestamp": "2026-11-28T15:09:37.986888+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 82.1681197565389,
+      "prix": 124.43,
+      "frais": 10.224179141306136,
+      "valeur_avant": 10224.179141306136,
+      "valeur_apres": 10213.954962164831,
+      "datetime": "2025-12-19 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": -0.0018192982142524574,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "90b65ad5403a360e72108bb434f761547070d933c0149f2ac90f0954a1887813",
+    "hash": "0c69f69d7b7a6672819e2948e8cc68a297e939622857fba93a9532c74fadaef1"
+  },
+  {
+    "index": 3,
+    "timestamp": "2026-11-28T15:09:37.987904+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 80.86654784595551,
+      "prix": 126.18,
+      "frais": 10.21395496216483,
+      "valeur_avant": 10213.954962164831,
+      "valeur_apres": 10203.741007202667,
+      "datetime": "2025-12-20 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005866927367250688,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "0c69f69d7b7a6672819e2948e8cc68a297e939622857fba93a9532c74fadaef1",
+    "hash": "04607c39c1ed0df8eedf75b51d389ffee9e6b1f1385fa134137ac30c76aa6c7e"
+  },
+  {
+    "index": 4,
+    "timestamp": "2026-11-28T15:09:37.987904+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 80.86654784595551,
+      "prix": 125.29,
+      "frais": 10.131769779619766,
+      "valeur_avant": 10131.769779619766,
+      "valeur_apres": 10121.638009840146,
+      "datetime": "2025-12-21 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0030741213264638438,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "04607c39c1ed0df8eedf75b51d389ffee9e6b1f1385fa134137ac30c76aa6c7e",
+    "hash": "b8051cd36f4b67e5f39de4bde069c8dab9c91b7e8a3e169413153727206c7f13"
+  },
+  {
+    "index": 5,
+    "timestamp": "2026-11-28T15:09:37.987904+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 80.85978705981853,
+      "prix": 125.05,
+      "frais": 10.121638009840146,
+      "valeur_avant": 10121.638009840146,
+      "valeur_apres": 10111.516371830307,
+      "datetime": "2025-12-21 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0051281075699597,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "b8051cd36f4b67e5f39de4bde069c8dab9c91b7e8a3e169413153727206c7f13",
+    "hash": "77b8b61f696c0fe3a952e26bbf70ae9cd0396a2415839ee5ff2645506368d211"
+  },
+  {
+    "index": 6,
+    "timestamp": "2026-11-28T15:09:37.987904+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 80.85978705981853,
+      "prix": 126.3,
+      "frais": 10.212591105655079,
+      "valeur_avant": 10212.59110565508,
+      "valeur_apres": 10202.378514549424,
+      "datetime": "2025-12-22 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.002339061480505147,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "77b8b61f696c0fe3a952e26bbf70ae9cd0396a2415839ee5ff2645506368d211",
+    "hash": "6583dec4faed75fbf72248b195c8669d2e0238582ea50ce6261d3953bdf7cf2b"
+  },
+  {
+    "index": 7,
+    "timestamp": "2026-11-28T15:09:37.990167+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 79.26719657827712,
+      "prix": 128.58,
+      "frais": 10.202378514549425,
+      "valeur_avant": 10202.378514549424,
+      "valeur_apres": 10192.176136034874,
+      "datetime": "2025-12-29 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.008659373149473449,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "6583dec4faed75fbf72248b195c8669d2e0238582ea50ce6261d3953bdf7cf2b",
+    "hash": "83021c15f296b82eb4240b78be85775051bed65a1cfcd2899bd7ae11c220b00e"
+  },
+  {
+    "index": 8,
+    "timestamp": "2026-11-28T15:09:37.990167+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 79.26719657827712,
+      "prix": 127.88,
+      "frais": 10.136689098430079,
+      "valeur_avant": 10136.689098430079,
+      "valeur_apres": 10126.552409331649,
+      "datetime": "2025-12-29 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0034467744181922557,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "83021c15f296b82eb4240b78be85775051bed65a1cfcd2899bd7ae11c220b00e",
+    "hash": "f867ded3ce925eeaff6c6d622e7c524e6ceccaf1be14ebbd213d10a65fc2ecf3"
+  },
+  {
+    "index": 9,
+    "timestamp": "2026-11-28T15:09:37.991619+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 80.95731319560113,
+      "prix": 124.96,
+      "frais": 10.12655240933165,
+      "valeur_avant": 10126.552409331649,
+      "valeur_apres": 10116.425856922317,
+      "datetime": "2026-01-01 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004746775117028727,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "f867ded3ce925eeaff6c6d622e7c524e6ceccaf1be14ebbd213d10a65fc2ecf3",
+    "hash": "ccccac16cbe45e4ba93ef53137deaa4e6d55fada2417cafbac1c30dc3970288c"
+  },
+  {
+    "index": 10,
+    "timestamp": "2026-11-28T15:09:37.991619+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 80.95731319560113,
+      "prix": 128.21,
+      "frais": 10.37953712480802,
+      "valeur_avant": 10379.537124808021,
+      "valeur_apres": 10369.157587683212,
+      "datetime": "2026-01-02 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003356640744108561,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "ccccac16cbe45e4ba93ef53137deaa4e6d55fada2417cafbac1c30dc3970288c",
+    "hash": "74414fdde8cefe3bfdef458e8fa6d31b8c94bafb3d471bbfb97dd51767617109"
+  },
+  {
+    "index": 11,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 78.60668106006624,
+      "prix": 131.78,
+      "frais": 10.369157587683212,
+      "valeur_avant": 10369.157587683212,
+      "valeur_apres": 10358.788430095528,
+      "datetime": "2026-01-03 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005711143992772706,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "74414fdde8cefe3bfdef458e8fa6d31b8c94bafb3d471bbfb97dd51767617109",
+    "hash": "854f2040dd31acc697bc48d1c50a405b1056cda0df1727091ef4d3ef0712731c"
+  },
+  {
+    "index": 12,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 78.60668106006624,
+      "prix": 134.62,
+      "frais": 10.582031404306118,
+      "valeur_avant": 10582.031404306117,
+      "valeur_apres": 10571.44937290181,
+      "datetime": "2026-01-04 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0002926938643765323,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "854f2040dd31acc697bc48d1c50a405b1056cda0df1727091ef4d3ef0712731c",
+    "hash": "09d053bf0afb81d325aea9c1cfb30aa07ef100a48697d35089c2e04b08c32921"
+  },
+  {
+    "index": 13,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 77.6021597731568,
+      "prix": 136.09,
+      "frais": 10.57144937290181,
+      "valeur_avant": 10571.44937290181,
+      "valeur_apres": 10560.87792352891,
+      "datetime": "2026-01-10 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005302136457154395,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "09d053bf0afb81d325aea9c1cfb30aa07ef100a48697d35089c2e04b08c32921",
+    "hash": "c3796b7c8aa254aeb8a5237a69c237b0eaa2483fe9ad13473392a66b97e0c4a9"
+  },
+  {
+    "index": 14,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 77.6021597731568,
+      "prix": 136.58,
+      "frais": 10.598902981817757,
+      "valeur_avant": 10598.902981817757,
+      "valeur_apres": 10588.30407883594,
+      "datetime": "2026-01-10 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0011224539586350843,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "c3796b7c8aa254aeb8a5237a69c237b0eaa2483fe9ad13473392a66b97e0c4a9",
+    "hash": "f94ae3b368fb3756c0b61f1cea71bf3c03d932467bf5f6dc757f260e1b4ae315"
+  },
+  {
+    "index": 15,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 74.20875385686196,
+      "prix": 142.54,
+      "frais": 10.58830407883594,
+      "valeur_avant": 10588.30407883594,
+      "valeur_apres": 10577.715774757104,
+      "datetime": "2026-01-12 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.013361817546954168,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "f94ae3b368fb3756c0b61f1cea71bf3c03d932467bf5f6dc757f260e1b4ae315",
+    "hash": "dde29655b98cfb3c9c2d78d4167b02730fb29879b920de8bbff9fc110f21740a"
+  },
+  {
+    "index": 16,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 74.20875385686196,
+      "prix": 141.0,
+      "frais": 10.463434293817537,
+      "valeur_avant": 10463.434293817536,
+      "valeur_apres": 10452.970859523719,
+      "datetime": "2026-01-12 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003682429788575192,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "dde29655b98cfb3c9c2d78d4167b02730fb29879b920de8bbff9fc110f21740a",
+    "hash": "bbeadb17d5c6a6d2e404527a9aeb9add3acb89242d81ddcf9c289720956fc84e"
+  },
+  {
+    "index": 17,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 71.76001847625203,
+      "prix": 145.52,
+      "frais": 10.452970859523719,
+      "valeur_avant": 10452.970859523719,
+      "valeur_apres": 10442.517888664195,
+      "datetime": "2026-01-14 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005367983359523664,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "bbeadb17d5c6a6d2e404527a9aeb9add3acb89242d81ddcf9c289720956fc84e",
+    "hash": "bf9ea6cd662469972aa4aeb92551c0dcf63febc8ff3252bb6fb882c8d1e610b2"
+  },
+  {
+    "index": 18,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 71.76001847625203,
+      "prix": 146.28,
+      "frais": 10.497055502706148,
+      "valeur_avant": 10497.055502706147,
+      "valeur_apres": 10486.55844720344,
+      "datetime": "2026-01-14 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.002572722314978002,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "bf9ea6cd662469972aa4aeb92551c0dcf63febc8ff3252bb6fb882c8d1e610b2",
+    "hash": "e7d0d16fd1c1a01ce922876ed1b9b944e3f34591790fc6c90f176c4cef73472c"
+  },
+  {
+    "index": 19,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 72.32358915261469,
+      "prix": 144.85,
+      "frais": 10.486558447203441,
+      "valeur_avant": 10486.55844720344,
+      "valeur_apres": 10476.071888756236,
+      "datetime": "2026-01-15 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004554451478481156,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "e7d0d16fd1c1a01ce922876ed1b9b944e3f34591790fc6c90f176c4cef73472c",
+    "hash": "04b0dd5199dadbff53fd2106e11ca0388c28f18665f21946a59aafb0bc6a529f"
+  },
+  {
+    "index": 20,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 72.32358915261469,
+      "prix": 143.48,
+      "frais": 10.376988571617154,
+      "valeur_avant": 10376.988571617154,
+      "valeur_apres": 10366.611583045536,
+      "datetime": "2026-01-15 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.002109105667830774,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "04b0dd5199dadbff53fd2106e11ca0388c28f18665f21946a59aafb0bc6a529f",
+    "hash": "66663c89a34f870fc05d373ca32e8852e45d15e964d1dccc9c7c297a9dde14d4"
+  },
+  {
+    "index": 21,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 72.72133257118524,
+      "prix": 142.41,
+      "frais": 10.366611583045536,
+      "valeur_avant": 10366.611583045536,
+      "valeur_apres": 10356.24497146249,
+      "datetime": "2026-01-16 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.006980232725312399,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "66663c89a34f870fc05d373ca32e8852e45d15e964d1dccc9c7c297a9dde14d4",
+    "hash": "897f83d3a57a0bba4289958d01091bd662cc62ddd898773239e71fac345e3712"
+  },
+  {
+    "index": 22,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 72.72133257118524,
+      "prix": 142.95,
+      "frais": 10.39551449105093,
+      "valeur_avant": 10395.51449105093,
+      "valeur_apres": 10385.11897655988,
+      "datetime": "2026-01-16 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.00251964009603079,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "897f83d3a57a0bba4289958d01091bd662cc62ddd898773239e71fac345e3712",
+    "hash": "613d6cae0b8f9070cc668acc7093104f436466cbd9eac403d5c738deb7970d39"
+  },
+  {
+    "index": 23,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 72.22733122795405,
+      "prix": 143.64,
+      "frais": 10.385118976559879,
+      "valeur_avant": 10385.11897655988,
+      "valeur_apres": 10374.73385758332,
+      "datetime": "2026-01-17 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004282583936649492,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "613d6cae0b8f9070cc668acc7093104f436466cbd9eac403d5c738deb7970d39",
+    "hash": "7bc228a4d4546f8eb013d1d2501137f521489513bd78c45f6c6f69f5e7339d51"
+  },
+  {
+    "index": 24,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 72.22733122795405,
+      "prix": 143.73,
+      "frais": 10.381234317393835,
+      "valeur_avant": 10381.234317393835,
+      "valeur_apres": 10370.853083076441,
+      "datetime": "2026-01-18 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0022862024437178274,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "7bc228a4d4546f8eb013d1d2501137f521489513bd78c45f6c6f69f5e7339d51",
+    "hash": "82d3b2d5a15768d7068e41887d3a82cbd59b1fa2bb55c61cde2373ef5914d3df"
+  },
+  {
+    "index": 25,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 83.20335873749892,
+      "prix": 124.52,
+      "frais": 10.370853083076442,
+      "valeur_avant": 10370.853083076441,
+      "valeur_apres": 10360.482229993364,
+      "datetime": "2026-01-27 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004821676979845255,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "82d3b2d5a15768d7068e41887d3a82cbd59b1fa2bb55c61cde2373ef5914d3df",
+    "hash": "1de6625bb991fb6b086b5e013c79b03457eec7ac939e0f21e4d7970b1914e186"
+  },
+  {
+    "index": 26,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 83.20335873749892,
+      "prix": 122.76,
+      "frais": 10.214044318615368,
+      "valeur_avant": 10214.044318615368,
+      "valeur_apres": 10203.830274296753,
+      "datetime": "2026-01-29 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.002959151337897297,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "1de6625bb991fb6b086b5e013c79b03457eec7ac939e0f21e4d7970b1914e186",
+    "hash": "9fd577471a31dc5194e92492ad8f676370aa17a9e67149443743edfa871c6f53"
+  },
+  {
+    "index": 27,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 100.16337274267914,
+      "prix": 101.77,
+      "frais": 10.203830274296754,
+      "valeur_avant": 10203.830274296753,
+      "valeur_apres": 10193.626444022457,
+      "datetime": "2026-01-31 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0107939113274279,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "9fd577471a31dc5194e92492ad8f676370aa17a9e67149443743edfa871c6f53",
+    "hash": "d976cfb371aec154b5f9c3e04f4365462d123f5bc36941b8a781550d934b072c"
+  },
+  {
+    "index": 28,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 100.16337274267914,
+      "prix": 105.2,
+      "frais": 10.537186812529846,
+      "valeur_avant": 10537.186812529846,
+      "valeur_apres": 10526.649625717317,
+      "datetime": "2026-02-01 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": -0.0014223259374360657,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "d976cfb371aec154b5f9c3e04f4365462d123f5bc36941b8a781550d934b072c",
+    "hash": "cb8a8943a40404968a782aae04cd0d39af9d21414622642db98c24259df00798"
+  },
+  {
+    "index": 29,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 104.34732065976979,
+      "prix": 100.78,
+      "frais": 10.526649625717317,
+      "valeur_avant": 10526.649625717317,
+      "valeur_apres": 10516.1229760916,
+      "datetime": "2026-02-02 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.007214371595187596,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "cb8a8943a40404968a782aae04cd0d39af9d21414622642db98c24259df00798",
+    "hash": "b261929c1f2ad6afb6345ef12261e223c11ea3d1824686211b18fcd3d3300885"
+  },
+  {
+    "index": 30,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 104.34732065976979,
+      "prix": 101.42,
+      "frais": 10.582905261313853,
+      "valeur_avant": 10582.905261313852,
+      "valeur_apres": 10572.322356052538,
+      "datetime": "2026-02-02 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0037596394341027155,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "b261929c1f2ad6afb6345ef12261e223c11ea3d1824686211b18fcd3d3300885",
+    "hash": "388417764eeba2fd9e4a98d4438d3362367a56e745333e6b19dade1b0a57cff6"
+  },
+  {
+    "index": 31,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 106.67356866676583,
+      "prix": 99.01,
+      "frais": 10.572322356052538,
+      "valeur_avant": 10572.322356052538,
+      "valeur_apres": 10561.750033696486,
+      "datetime": "2026-02-03 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004598642041000542,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "388417764eeba2fd9e4a98d4438d3362367a56e745333e6b19dade1b0a57cff6",
+    "hash": "9f3a85eccbf560f9dd555352e97f45d723ef36542c3388e1856fb68b3840ce2b"
+  },
+  {
+    "index": 32,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 106.67356866676583,
+      "prix": 99.12,
+      "frais": 10.57348412624983,
+      "valeur_avant": 10573.48412624983,
+      "valeur_apres": 10562.910642123581,
+      "datetime": "2026-02-04 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0035033508482946807,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "9f3a85eccbf560f9dd555352e97f45d723ef36542c3388e1856fb68b3840ce2b",
+    "hash": "27050e0536dbba3efbcd48289218cdf9411f54460845aa345070905bcc42aac7"
+  },
+  {
+    "index": 33,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 107.77599562334244,
+      "prix": 97.91,
+      "frais": 10.562910642123581,
+      "valeur_avant": 10562.910642123581,
+      "valeur_apres": 10552.347731481457,
+      "datetime": "2026-02-04 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004175623391660329,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "27050e0536dbba3efbcd48289218cdf9411f54460845aa345070905bcc42aac7",
+    "hash": "48ca4eda6232b19181b4840dadf662f4720f06ff54710fb54185a031390552c1"
+  },
+  {
+    "index": 34,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 107.77599562334244,
+      "prix": 96.12,
+      "frais": 10.359428699315677,
+      "valeur_avant": 10359.428699315677,
+      "valeur_apres": 10349.06927061636,
+      "datetime": "2026-02-04 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0024755670629193287,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "48ca4eda6232b19181b4840dadf662f4720f06ff54710fb54185a031390552c1",
+    "hash": "735cf3fda7950331ad25c7893198f0959737f1675c2c8830e1c8034d61ba5144"
+  },
+  {
+    "index": 35,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 111.40862285932914,
+      "prix": 92.8,
+      "frais": 10.349069270616361,
+      "valeur_avant": 10349.06927061636,
+      "valeur_apres": 10338.720201345744,
+      "datetime": "2026-02-04 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.011306523634151182,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "735cf3fda7950331ad25c7893198f0959737f1675c2c8830e1c8034d61ba5144",
+    "hash": "9d861ab34038e9d73f7a8fc78f18fba56b778166eedb158993f23c766a20ed0f"
+  },
+  {
+    "index": 36,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 111.40862285932914,
+      "prix": 81.68,
+      "frais": 9.099856315150006,
+      "valeur_avant": 9099.856315150006,
+      "valeur_apres": 9090.756458834856,
+      "datetime": "2026-02-05 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.03111544668047775,
+      "signal": "HOLD",
+      "raison": "stop-loss"
+    },
+    "previous_hash": "9d861ab34038e9d73f7a8fc78f18fba56b778166eedb158993f23c766a20ed0f",
+    "hash": "bb6521805dc159df7b5f9242c004907b8cd380382f4c4d6c3e5748b9315f523c"
+  },
+  {
+    "index": 37,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 104.91757974094294,
+      "prix": 86.56,
+      "frais": 9.090756458834855,
+      "valeur_avant": 9090.756458834856,
+      "valeur_apres": 9081.665702376022,
+      "datetime": "2026-02-07 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.007305702584650138,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "bb6521805dc159df7b5f9242c004907b8cd380382f4c4d6c3e5748b9315f523c",
+    "hash": "afddcd5165af0acf091bb7459a242e0e4386b180cddbd4646ada75b423b4b54c"
+  },
+  {
+    "index": 38,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 104.91757974094294,
+      "prix": 85.86,
+      "frais": 9.008223396557362,
+      "valeur_avant": 9008.223396557361,
+      "valeur_apres": 8999.215173160805,
+      "datetime": "2026-02-10 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0022784633177786715,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "afddcd5165af0acf091bb7459a242e0e4386b180cddbd4646ada75b423b4b54c",
+    "hash": "ad16631dfbd653fac4e2cb2213eda0ae027b8a41bb894c549dbdbdd5de27bbca"
+  },
+  {
+    "index": 39,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 111.94391679725618,
+      "prix": 80.31,
+      "frais": 8.999215173160804,
+      "valeur_avant": 8999.215173160805,
+      "valeur_apres": 8990.215957987644,
+      "datetime": "2026-02-13 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005739907521492604,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "ad16631dfbd653fac4e2cb2213eda0ae027b8a41bb894c549dbdbdd5de27bbca",
+    "hash": "55169f6e6846fed3b97dd10cc1630dc4b75140affccd2a782a1a23ceb0e78ff9"
+  },
+  {
+    "index": 40,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 111.94391679725618,
+      "prix": 83.2,
+      "frais": 9.313733877531716,
+      "valeur_avant": 9313.733877531715,
+      "valeur_apres": 9304.420143654183,
+      "datetime": "2026-02-13 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0022932307023117828,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "55169f6e6846fed3b97dd10cc1630dc4b75140affccd2a782a1a23ceb0e78ff9",
+    "hash": "99e4f648ae4ead3243c63a1776293046e176e0afe55ab2847e244addd1ec5e66"
+  },
+  {
+    "index": 41,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 109.2386381891001,
+      "prix": 85.09,
+      "frais": 9.304420143654182,
+      "valeur_avant": 9304.420143654183,
+      "valeur_apres": 9295.115723510527,
+      "datetime": "2026-02-18 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004210135221864288,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "99e4f648ae4ead3243c63a1776293046e176e0afe55ab2847e244addd1ec5e66",
+    "hash": "5ee371b8f53822497b125a84a3e868c179cdbfdc5ed2011580f88ff053f43fe6"
+  },
+  {
+    "index": 42,
+    "timestamp": "2026-11-28T15:09:37.992355+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 109.2386381891001,
+      "prix": 85.34,
+      "frais": 9.322425383057803,
+      "valeur_avant": 9322.425383057804,
+      "valeur_apres": 9313.102957674746,
+      "datetime": "2026-02-18 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.002849567412808067,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "5ee371b8f53822497b125a84a3e868c179cdbfdc5ed2011580f88ff053f43fe6",
+    "hash": "16350aefa83ab7b5cc75fb911eb28fda30ff1287c2aa64ccf936879c7d52b2f5"
+  },
+  {
+    "index": 43,
+    "timestamp": "2026-11-28T15:09:38.007078+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 109.77923132409524,
+      "prix": 84.75,
+      "frais": 9.313102957674745,
+      "valeur_avant": 9313.102957674746,
+      "valeur_apres": 9303.789854717072,
+      "datetime": "2026-02-20 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004713775086156191,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "16350aefa83ab7b5cc75fb911eb28fda30ff1287c2aa64ccf936879c7d52b2f5",
+    "hash": "8ae0d705151e3dd29b9974dedb7590fa0d6e6e5cc43596439165d6c968a38a6a"
+  },
+  {
+    "index": 44,
+    "timestamp": "2026-11-28T15:09:38.007078+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 109.77923132409524,
+      "prix": 84.68,
+      "frais": 9.296105308524385,
+      "valeur_avant": 9296.105308524386,
+      "valeur_apres": 9286.809203215862,
+      "datetime": "2026-02-21 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0016867524823697528,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "8ae0d705151e3dd29b9974dedb7590fa0d6e6e5cc43596439165d6c968a38a6a",
+    "hash": "acb2688e58fe96c83d5789c32d718ec75c382bc1565611d9de593627c505bb0b"
+  },
+  {
+    "index": 45,
+    "timestamp": "2026-11-28T15:09:38.008173+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 111.12136057027962,
+      "prix": 83.49,
+      "frais": 9.286809203215862,
+      "valeur_avant": 9286.809203215862,
+      "valeur_apres": 9277.522394012645,
+      "datetime": "2026-02-22 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004049576813115035,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "acb2688e58fe96c83d5789c32d718ec75c382bc1565611d9de593627c505bb0b",
+    "hash": "56ec20ba998ff9fd8c61a28ad87602de604fc0a442fbca0f6c23eb8783cc81a1"
+  },
+  {
+    "index": 46,
+    "timestamp": "2026-11-28T15:09:38.008173+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 111.12136057027962,
+      "prix": 83.3,
+      "frais": 9.256409335504292,
+      "valeur_avant": 9256.409335504291,
+      "valeur_apres": 9247.152926168787,
+      "datetime": "2026-02-22 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0017164359570657922,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "56ec20ba998ff9fd8c61a28ad87602de604fc0a442fbca0f6c23eb8783cc81a1",
+    "hash": "b8f1dffbd3251f47febc85b8ce041367644d6e78768343300a29f0e0f2f7d788"
+  },
+  {
+    "index": 47,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 104.91659026964926,
+      "prix": 88.05,
+      "frais": 9.247152926168786,
+      "valeur_avant": 9247.152926168787,
+      "valeur_apres": 9237.905773242617,
+      "datetime": "2026-02-26 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.013116336965498979,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "b8f1dffbd3251f47febc85b8ce041367644d6e78768343300a29f0e0f2f7d788",
+    "hash": "112b4cf6bef5ebc89603bf011ca33522683077f69e52c9e922a15807e57c12de"
+  },
+  {
+    "index": 48,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 104.91659026964926,
+      "prix": 81.84,
+      "frais": 8.586373747668096,
+      "valeur_avant": 8586.373747668096,
+      "valeur_apres": 8577.787373920428,
+      "datetime": "2026-02-28 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0029311308424658225,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "112b4cf6bef5ebc89603bf011ca33522683077f69e52c9e922a15807e57c12de",
+    "hash": "856c6b314cf2daf0d83652468a1695a39edd6259ec2c3aba1a1e16ab823c8462"
+  },
+  {
+    "index": 49,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 104.82213561524779,
+      "prix": 81.75,
+      "frais": 8.577787373920428,
+      "valeur_avant": 8577.787373920428,
+      "valeur_apres": 8569.209586546507,
+      "datetime": "2026-02-28 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.006337254819875305,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "856c6b314cf2daf0d83652468a1695a39edd6259ec2c3aba1a1e16ab823c8462",
+    "hash": "df88e79c784f11e7d9e973f4916e706b2acc96152f248f58f0a63580fac730ad"
+  },
+  {
+    "index": 50,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 104.82213561524779,
+      "prix": 78.78,
+      "frais": 8.25788784376922,
+      "valeur_avant": 8257.88784376922,
+      "valeur_apres": 8249.629955925451,
+      "datetime": "2026-02-28 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": -0.002402136197938819,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "df88e79c784f11e7d9e973f4916e706b2acc96152f248f58f0a63580fac730ad",
+    "hash": "808fe5742a50afdd58348146beda13575290c2980667344e9243b87a5c4df651"
+  },
+  {
+    "index": 51,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 96.19914002532421,
+      "prix": 85.67,
+      "frais": 8.249629955925451,
+      "valeur_avant": 8249.629955925451,
+      "valeur_apres": 8241.380325969525,
+      "datetime": "2026-03-01 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004094121077294696,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "808fe5742a50afdd58348146beda13575290c2980667344e9243b87a5c4df651",
+    "hash": "b4514134ab0f57f36b5a769f7488caeca6b7c679d4cd01fd9d6fdd18cc762013"
+  },
+  {
+    "index": 52,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 96.19914002532421,
+      "prix": 83.88,
+      "frais": 8.069183865324195,
+      "valeur_avant": 8069.183865324195,
+      "valeur_apres": 8061.114681458871,
+      "datetime": "2026-03-02 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003915488625049136,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "b4514134ab0f57f36b5a769f7488caeca6b7c679d4cd01fd9d6fdd18cc762013",
+    "hash": "63495a7450e17a17d593d5651f2bbe65903af0c4d18d50c22da6cbf7d071230a"
+  },
+  {
+    "index": 53,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 91.87739380236636,
+      "prix": 87.65,
+      "frais": 8.061114681458871,
+      "valeur_avant": 8061.114681458871,
+      "valeur_apres": 8053.053566777412,
+      "datetime": "2026-03-02 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.009681925762759613,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "63495a7450e17a17d593d5651f2bbe65903af0c4d18d50c22da6cbf7d071230a",
+    "hash": "2d16202be9f4c8abeb455b6570be4336d23b9b5e29a50ed91dfc96aa53bcdf89"
+  },
+  {
+    "index": 54,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 91.87739380236636,
+      "prix": 85.08,
+      "frais": 7.81692866470533,
+      "valeur_avant": 7816.9286647053295,
+      "valeur_apres": 7809.111736040624,
+      "datetime": "2026-03-03 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003073943671485127,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "2d16202be9f4c8abeb455b6570be4336d23b9b5e29a50ed91dfc96aa53bcdf89",
+    "hash": "4f417fd62a1ea69d8d6187a6bfb51aab0414906ab0cf0c5939d1ef998685ee5e"
+  },
+  {
+    "index": 55,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 89.69076367331091,
+      "prix": 86.98,
+      "frais": 7.809111736040625,
+      "valeur_avant": 7809.111736040624,
+      "valeur_apres": 7801.302624304583,
+      "datetime": "2026-03-04 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004669353176275939,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "4f417fd62a1ea69d8d6187a6bfb51aab0414906ab0cf0c5939d1ef998685ee5e",
+    "hash": "bed354634b494af25dd832f82cec9aa02ca7c976ac2f2588b5be62533525b2fc"
+  },
+  {
+    "index": 56,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 89.69076367331091,
+      "prix": 85.77,
+      "frais": 7.692776800259877,
+      "valeur_avant": 7692.776800259877,
+      "valeur_apres": 7685.084023459617,
+      "datetime": "2026-03-04 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.001992844092928707,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "bed354634b494af25dd832f82cec9aa02ca7c976ac2f2588b5be62533525b2fc",
+    "hash": "a6719df06053cc586f4da86df80ea933e4287931693b600049d961ce7ef029d8"
+  },
+  {
+    "index": 57,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 85.53251937874506,
+      "prix": 89.76,
+      "frais": 7.685084023459617,
+      "valeur_avant": 7685.084023459617,
+      "valeur_apres": 7677.398939436157,
+      "datetime": "2026-03-04 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004419553945797729,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "a6719df06053cc586f4da86df80ea933e4287931693b600049d961ce7ef029d8",
+    "hash": "323d8f86a4d27f292b513825960157b51c9b5e1422a86c37207712c82f3dce9f"
+  },
+  {
+    "index": 58,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 85.53251937874506,
+      "prix": 88.7,
+      "frais": 7.586734468894688,
+      "valeur_avant": 7586.734468894688,
+      "valeur_apres": 7579.147734425793,
+      "datetime": "2026-03-06 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003647004445583736,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "323d8f86a4d27f292b513825960157b51c9b5e1422a86c37207712c82f3dce9f",
+    "hash": "3c36b7cdd17c72e7d5a017bb700d96369a10afa326cef148a5c34f1709b63f39"
+  },
+  {
+    "index": 59,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 86.78015572139103,
+      "prix": 87.25,
+      "frais": 7.579147734425793,
+      "valeur_avant": 7579.147734425793,
+      "valeur_apres": 7571.568586691367,
+      "datetime": "2026-03-06 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.006092875798260294,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "3c36b7cdd17c72e7d5a017bb700d96369a10afa326cef148a5c34f1709b63f39",
+    "hash": "4ac4bb42aadf04264f61c1b5d981038633cda0e903e96dae8f74065facff74f7"
+  },
+  {
+    "index": 60,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 86.78015572139103,
+      "prix": 85.21,
+      "frais": 7.394537069019729,
+      "valeur_avant": 7394.537069019729,
+      "valeur_apres": 7387.142531950709,
+      "datetime": "2026-03-06 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0012602565708521008,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "4ac4bb42aadf04264f61c1b5d981038633cda0e903e96dae8f74065facff74f7",
+    "hash": "2e3d0cbe84783b32fc510b13a767e9c7d729f0b5348161ab2e650bedcded15ac"
+  },
+  {
+    "index": 61,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 85.84105373291565,
+      "prix": 85.97,
+      "frais": 7.387142531950709,
+      "valeur_avant": 7387.142531950709,
+      "valeur_apres": 7379.755389418759,
+      "datetime": "2026-03-09 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004749100962153993,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "2e3d0cbe84783b32fc510b13a767e9c7d729f0b5348161ab2e650bedcded15ac",
+    "hash": "0a74e49bf9484b488a64fdbf3ed4b3e28c80b149829f8ac44d04cc674e7c968b"
+  },
+  {
+    "index": 62,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 85.84105373291565,
+      "prix": 85.56,
+      "frais": 7.344560557388264,
+      "valeur_avant": 7344.560557388264,
+      "valeur_apres": 7337.215996830876,
+      "datetime": "2026-03-10 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0034503356829675698,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "0a74e49bf9484b488a64fdbf3ed4b3e28c80b149829f8ac44d04cc674e7c968b",
+    "hash": "2a4332b080d1256099062d7d998c4d48bb07a182d3305a79ff13fa7da8bce1ee"
+  },
+  {
+    "index": 63,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 82.97349763226222,
+      "prix": 88.34,
+      "frais": 7.337215996830876,
+      "valeur_avant": 7337.215996830876,
+      "valeur_apres": 7329.878780834045,
+      "datetime": "2026-03-10 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0063621146402397435,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "2a4332b080d1256099062d7d998c4d48bb07a182d3305a79ff13fa7da8bce1ee",
+    "hash": "50ac91347d537543ec249f6d364428761fc72fa3f0e4018a0402f409da2f0d35"
+  },
+  {
+    "index": 64,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 82.97349763226222,
+      "prix": 86.01,
+      "frais": 7.136550531350874,
+      "valeur_avant": 7136.550531350874,
+      "valeur_apres": 7129.413980819523,
+      "datetime": "2026-03-10 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.002180537320234339,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "50ac91347d537543ec249f6d364428761fc72fa3f0e4018a0402f409da2f0d35",
+    "hash": "b13bbd4995a0133a11b22b9ff24cd218da93ef140b7cba9e9d73965be1ad9de3"
+  },
+  {
+    "index": 65,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 79.4011657395619,
+      "prix": 89.7,
+      "frais": 7.129413980819523,
+      "valeur_avant": 7129.413980819523,
+      "valeur_apres": 7122.284566838703,
+      "datetime": "2026-03-13 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004940927760593954,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "b13bbd4995a0133a11b22b9ff24cd218da93ef140b7cba9e9d73965be1ad9de3",
+    "hash": "a53e9efddc2c4724f2f181dc32b5680cebc5a0662c8367f02199e21b1d5eec6d"
+  },
+  {
+    "index": 66,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 79.4011657395619,
+      "prix": 88.68,
+      "frais": 7.04129537778435,
+      "valeur_avant": 7041.29537778435,
+      "valeur_apres": 7034.254082406566,
+      "datetime": "2026-03-13 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0010447192659420491,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "a53e9efddc2c4724f2f181dc32b5680cebc5a0662c8367f02199e21b1d5eec6d",
+    "hash": "6d287acc51e543b2a8ce09e58cf7b683a8966636f592588b855eb408f3a18a2c"
+  },
+  {
+    "index": 67,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 78.52519642780378,
+      "prix": 89.49,
+      "frais": 7.034254082406567,
+      "valeur_avant": 7034.254082406566,
+      "valeur_apres": 7027.21982832416,
+      "datetime": "2026-03-13 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.006491974986214641,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "6d287acc51e543b2a8ce09e58cf7b683a8966636f592588b855eb408f3a18a2c",
+    "hash": "62141ea8e1d8dcf800b6c32450a6e916d87194917038fd942651de39b7c142c0"
+  },
+  {
+    "index": 68,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 78.52519642780378,
+      "prix": 88.91,
+      "frais": 6.981675214396034,
+      "valeur_avant": 6981.675214396034,
+      "valeur_apres": 6974.693539181638,
+      "datetime": "2026-03-13 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.00029728072787995555,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "62141ea8e1d8dcf800b6c32450a6e916d87194917038fd942651de39b7c142c0",
+    "hash": "b55ee55e8e0f49c4d575a4d16d977be18caf28d9a75100bd054434367ffb87a4"
+  },
+  {
+    "index": 69,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 75.48173378444866,
+      "prix": 92.31,
+      "frais": 6.974693539181638,
+      "valeur_avant": 6974.693539181638,
+      "valeur_apres": 6967.7188456424565,
+      "datetime": "2026-03-16 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.006671674234338668,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "b55ee55e8e0f49c4d575a4d16d977be18caf28d9a75100bd054434367ffb87a4",
+    "hash": "099c019765681f762727873f9e343c7e05ea3835ff30d45ebc114a3ebe7bb246"
+  },
+  {
+    "index": 70,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 75.48173378444866,
+      "prix": 94.07,
+      "frais": 7.100566697103085,
+      "valeur_avant": 7100.566697103085,
+      "valeur_apres": 7093.466130405982,
+      "datetime": "2026-03-17 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0030465880213570128,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "099c019765681f762727873f9e343c7e05ea3835ff30d45ebc114a3ebe7bb246",
+    "hash": "0628de5075e54f689a72bd93d7326f7e7cf7c1785fd09cf4becc5c4500bfde6b"
+  },
+  {
+    "index": 71,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 74.54631458316406,
+      "prix": 95.06,
+      "frais": 7.093466130405982,
+      "valeur_avant": 7093.466130405982,
+      "valeur_apres": 7086.3726642755755,
+      "datetime": "2026-03-18 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004967501036010781,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "0628de5075e54f689a72bd93d7326f7e7cf7c1785fd09cf4becc5c4500bfde6b",
+    "hash": "4c71dfd7ec8977201b8d86dc85911948b072d98c3e42e1f1fc94609a8bc24d89"
+  },
+  {
+    "index": 72,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 74.54631458316406,
+      "prix": 92.0,
+      "frais": 6.8582609416510945,
+      "valeur_avant": 6858.260941651094,
+      "valeur_apres": 6851.402680709443,
+      "datetime": "2026-03-18 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0014749310861928116,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "4c71dfd7ec8977201b8d86dc85911948b072d98c3e42e1f1fc94609a8bc24d89",
+    "hash": "3e08685eea729cd931f998061f7c99d70d3415ad94b52f1f3c96cbc142713cf8"
+  },
+  {
+    "index": 73,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.08438503811398,
+      "prix": 89.96,
+      "frais": 6.851402680709444,
+      "valeur_avant": 6851.402680709443,
+      "valeur_apres": 6844.551278028733,
+      "datetime": "2026-03-23 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.007695712666771345,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "3e08685eea729cd931f998061f7c99d70d3415ad94b52f1f3c96cbc142713cf8",
+    "hash": "aed51a069f9ef263c772d80f67537c96688335ea133a2944b0bf574a927d6f0e"
+  },
+  {
+    "index": 74,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.08438503811398,
+      "prix": 90.34,
+      "frais": 6.873463344343217,
+      "valeur_avant": 6873.463344343217,
+      "valeur_apres": 6866.589880998874,
+      "datetime": "2026-03-24 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0015993729553168382,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "aed51a069f9ef263c772d80f67537c96688335ea133a2944b0bf574a927d6f0e",
+    "hash": "0eb63d44feea2a6a896de0338463263459db398ec7a862d87e84487f712e28ac"
+  },
+  {
+    "index": 75,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.43997427142719,
+      "prix": 89.74,
+      "frais": 6.866589880998874,
+      "valeur_avant": 6866.589880998874,
+      "valeur_apres": 6859.723291117875,
+      "datetime": "2026-03-24 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004577142819411782,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "0eb63d44feea2a6a896de0338463263459db398ec7a862d87e84487f712e28ac",
+    "hash": "0d829dbe689453698bf05266c027a7908a14514e28157c097e8862d5b953b3b6"
+  },
+  {
+    "index": 76,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.43997427142719,
+      "prix": 91.82,
+      "frais": 7.018718437602445,
+      "valeur_avant": 7018.718437602444,
+      "valeur_apres": 7011.699719164842,
+      "datetime": "2026-03-25 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003523440459279331,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "0d829dbe689453698bf05266c027a7908a14514e28157c097e8862d5b953b3b6",
+    "hash": "1bbea73ca8b7bd5bc17c61997051eb0b83e98725c8043d3695950dcf6db6302e"
+  },
+  {
+    "index": 77,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.38700130257008,
+      "prix": 91.7,
+      "frais": 7.011699719164842,
+      "valeur_avant": 7011.699719164842,
+      "valeur_apres": 7004.688019445677,
+      "datetime": "2026-03-26 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005993703246700953,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "1bbea73ca8b7bd5bc17c61997051eb0b83e98725c8043d3695950dcf6db6302e",
+    "hash": "e825eec06356f320fed8df3fd44b2abc9ed2d8522e7eed9fc8e00f50704228dc"
+  },
+  {
+    "index": 78,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.38700130257008,
+      "prix": 89.1,
+      "frais": 6.806081816058994,
+      "valeur_avant": 6806.081816058994,
+      "valeur_apres": 6799.275734242935,
+      "datetime": "2026-03-26 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0038970659522143698,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "e825eec06356f320fed8df3fd44b2abc9ed2d8522e7eed9fc8e00f50704228dc",
+    "hash": "f7b69abfc078d4be0ba7f666971d40ce0b0495f1e748f3b36b1de06de23e61f2"
+  },
+  {
+    "index": 79,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 81.24971840321403,
+      "prix": 83.6,
+      "frais": 6.7992757342429355,
+      "valeur_avant": 6799.275734242935,
+      "valeur_apres": 6792.476458508692,
+      "datetime": "2026-03-31 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005223144323511721,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "f7b69abfc078d4be0ba7f666971d40ce0b0495f1e748f3b36b1de06de23e61f2",
+    "hash": "ec35c8aebe1d17cb25b357ebc9b67fa5d221816ef96f8cff4de6ee72f7a10e7c"
+  },
+  {
+    "index": 80,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 81.24971840321403,
+      "prix": 80.85,
+      "frais": 6.569039732899855,
+      "valeur_avant": 6569.039732899854,
+      "valeur_apres": 6562.470693166954,
+      "datetime": "2026-03-31 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": -0.001320177788698378,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "ec35c8aebe1d17cb25b357ebc9b67fa5d221816ef96f8cff4de6ee72f7a10e7c",
+    "hash": "48e18ad620a02adc55b7184365fc97948f04387a2be31a63a219797c4bbe7d2c"
+  },
+  {
+    "index": 81,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 80.8373393646583,
+      "prix": 81.1,
+      "frais": 6.562470693166954,
+      "valeur_avant": 6562.470693166954,
+      "valeur_apres": 6555.908222473789,
+      "datetime": "2026-04-04 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0040841908320463065,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "48e18ad620a02adc55b7184365fc97948f04387a2be31a63a219797c4bbe7d2c",
+    "hash": "8adbdf05bccacf0b836dee2c1e8f0c2085aea0e7d8934cf3b1b8187a71f5d11c"
+  },
+  {
+    "index": 82,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 80.8373393646583,
+      "prix": 80.86,
+      "frais": 6.53650726102627,
+      "valeur_avant": 6536.5072610262705,
+      "valeur_apres": 6529.970753765244,
+      "datetime": "2026-04-04 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003729778304427959,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "8adbdf05bccacf0b836dee2c1e8f0c2085aea0e7d8934cf3b1b8187a71f5d11c",
+    "hash": "370dabf2b9696931d48d0be9586746780ca0a8e5ae79ef54cd111f5db079af2e"
+  },
+  {
+    "index": 83,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 79.6610182319145,
+      "prix": 81.89,
+      "frais": 6.529970753765244,
+      "valeur_avant": 6529.970753765244,
+      "valeur_apres": 6523.440783011478,
+      "datetime": "2026-04-06 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004207627391729487,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "370dabf2b9696931d48d0be9586746780ca0a8e5ae79ef54cd111f5db079af2e",
+    "hash": "f46b282e23de4555f82ea884ebf69599acb7ad40cdca28c32cdbb5abc1283b0b"
+  },
+  {
+    "index": 84,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 79.6610182319145,
+      "prix": 82.11,
+      "frais": 6.5409662070225,
+      "valeur_avant": 6540.9662070224995,
+      "valeur_apres": 6534.425240815477,
+      "datetime": "2026-04-06 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0014698290727371754,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "f46b282e23de4555f82ea884ebf69599acb7ad40cdca28c32cdbb5abc1283b0b",
+    "hash": "cd4ffdd704731237616ecdb2ea9898da7bd903d1210f59485fec213051d674ea"
+  },
+  {
+    "index": 85,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.29605908806289,
+      "prix": 85.56,
+      "frais": 6.5344252408154775,
+      "valeur_avant": 6534.425240815477,
+      "valeur_apres": 6527.890815574661,
+      "datetime": "2026-04-08 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.008199556537372373,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "cd4ffdd704731237616ecdb2ea9898da7bd903d1210f59485fec213051d674ea",
+    "hash": "29a67ef1729a8396afc9ae6b0eaaa87ee18653d1d06df0a17ee89ebe1235fee0"
+  },
+  {
+    "index": 86,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.29605908806289,
+      "prix": 83.33,
+      "frais": 6.35775060380828,
+      "valeur_avant": 6357.75060380828,
+      "valeur_apres": 6351.392853204472,
+      "datetime": "2026-04-10 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003203926742904933,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "29a67ef1729a8396afc9ae6b0eaaa87ee18653d1d06df0a17ee89ebe1235fee0",
+    "hash": "ba2bcd5bd235ca7c9d3ddb8044b2576bff032dfa3e11f3f520b11c9740b250d5"
+  },
+  {
+    "index": 87,
+    "timestamp": "2026-11-28T15:09:38.008948+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.54773145555878,
+      "prix": 82.89,
+      "frais": 6.351392853204472,
+      "valeur_avant": 6351.392853204472,
+      "valeur_apres": 6345.041460351267,
+      "datetime": "2026-04-10 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005443596584546058,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "ba2bcd5bd235ca7c9d3ddb8044b2576bff032dfa3e11f3f520b11c9740b250d5",
+    "hash": "1787183c901f643c535db800077218925dee37aa3d5a635d856cf1ef1bd23010"
+  },
+  {
+    "index": 88,
+    "timestamp": "2026-11-28T15:09:38.024300+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.54773145555878,
+      "prix": 82.32,
+      "frais": 6.301409253421598,
+      "valeur_avant": 6301.409253421598,
+      "valeur_apres": 6295.107844168177,
+      "datetime": "2026-04-12 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": -0.00016477116984470012,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "1787183c901f643c535db800077218925dee37aa3d5a635d856cf1ef1bd23010",
+    "hash": "82aabcaf7bc7973beccd48c5094523a49561fed4c3e76f7b3e0231924a920aa2"
+  },
+  {
+    "index": 89,
+    "timestamp": "2026-11-28T15:09:38.024865+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 72.69463341028792,
+      "prix": 86.51,
+      "frais": 6.295107844168177,
+      "valeur_avant": 6295.107844168177,
+      "valeur_apres": 6288.812736324008,
+      "datetime": "2026-04-14 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.00885967517909168,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "82aabcaf7bc7973beccd48c5094523a49561fed4c3e76f7b3e0231924a920aa2",
+    "hash": "2f9038b92e1a39ac47869e8f2eedb2386109198719b2ebf8c7ab887ec608a837"
+  },
+  {
+    "index": 90,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 72.69463341028792,
+      "prix": 83.72,
+      "frais": 6.085994709109305,
+      "valeur_avant": 6085.9947091093045,
+      "valeur_apres": 6079.908714400195,
+      "datetime": "2026-04-15 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0024430732745070374,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "2f9038b92e1a39ac47869e8f2eedb2386109198719b2ebf8c7ab887ec608a837",
+    "hash": "4da5883d2a99103bade2743e3d59a924602e466e7c17187f66c8d8a4e51d82b5"
+  },
+  {
+    "index": 91,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 70.12039720256054,
+      "prix": 86.62,
+      "frais": 6.0799087144001955,
+      "valeur_avant": 6079.908714400195,
+      "valeur_apres": 6073.828805685795,
+      "datetime": "2026-04-16 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004287859027622695,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "4da5883d2a99103bade2743e3d59a924602e466e7c17187f66c8d8a4e51d82b5",
+    "hash": "d36016d3d63419af9fe5a3688843a3949c442fe989d3958a81533ff2fc84486a"
+  },
+  {
+    "index": 92,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 70.12039720256054,
+      "prix": 88.77,
+      "frais": 6.224587659671299,
+      "valeur_avant": 6224.587659671299,
+      "valeur_apres": 6218.363072011627,
+      "datetime": "2026-04-18 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0026463345709016694,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "d36016d3d63419af9fe5a3688843a3949c442fe989d3958a81533ff2fc84486a",
+    "hash": "f92201b19048691bf399d650ec19ae3f8e8b033baa22c5c52b730b30f48bd7fa"
+  },
+  {
+    "index": 93,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 70.32085928163477,
+      "prix": 88.34,
+      "frais": 6.218363072011627,
+      "valeur_avant": 6218.363072011627,
+      "valeur_apres": 6212.144708939615,
+      "datetime": "2026-04-18 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004979574399083904,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "f92201b19048691bf399d650ec19ae3f8e8b033baa22c5c52b730b30f48bd7fa",
+    "hash": "a77645c8c8ddd3a39cea01d7bfa505dd72df029edc5993123982d57c93e10004"
+  },
+  {
+    "index": 94,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 70.32085928163477,
+      "prix": 85.61,
+      "frais": 6.020168763100752,
+      "valeur_avant": 6020.168763100753,
+      "valeur_apres": 6014.148594337652,
+      "datetime": "2026-04-19 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.00011137988590277301,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "a77645c8c8ddd3a39cea01d7bfa505dd72df029edc5993123982d57c93e10004",
+    "hash": "2e57ba7cdf34117b62b8143a80ef5e79ea54d02a1675f2e1a37acb7b0ac822e6"
+  },
+  {
+    "index": 95,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 68.12716232841949,
+      "prix": 88.19,
+      "frais": 6.0141485943376525,
+      "valeur_avant": 6014.148594337652,
+      "valeur_apres": 6008.134445743314,
+      "datetime": "2026-04-22 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005331804343739488,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "2e57ba7cdf34117b62b8143a80ef5e79ea54d02a1675f2e1a37acb7b0ac822e6",
+    "hash": "1a56f56913118228cdafb9c702339f0bae613061350f40819c410f383f3cb649"
+  },
+  {
+    "index": 96,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 68.12716232841949,
+      "prix": 87.38,
+      "frais": 5.952951444257295,
+      "valeur_avant": 5952.9514442572945,
+      "valeur_apres": 5946.998492813037,
+      "datetime": "2026-04-22 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0033225610509802703,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "1a56f56913118228cdafb9c702339f0bae613061350f40819c410f383f3cb649",
+    "hash": "f3ad73cb0e44517cc7db3025f3e70476cc4669168037b0d2ff30960b60f0712c"
+  },
+  {
+    "index": 97,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 66.10717140670106,
+      "prix": 89.87,
+      "frais": 5.946998492813037,
+      "valeur_avant": 5946.998492813037,
+      "valeur_apres": 5941.051494320224,
+      "datetime": "2026-05-06 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0064318053728240135,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "f3ad73cb0e44517cc7db3025f3e70476cc4669168037b0d2ff30960b60f0712c",
+    "hash": "f9f291a6a6b1d2d4e76f1829e36edec5ca0c578d35d1efce300f246323e4f7bc"
+  },
+  {
+    "index": 98,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 66.10717140670106,
+      "prix": 89.27,
+      "frais": 5.9013871914762035,
+      "valeur_avant": 5901.387191476203,
+      "valeur_apres": 5895.485804284727,
+      "datetime": "2026-05-06 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0021268657222351713,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "f9f291a6a6b1d2d4e76f1829e36edec5ca0c578d35d1efce300f246323e4f7bc",
+    "hash": "740663caabf517aae293cdc9549832c80f425e67e0a0615261fb2944ccf98079"
+  },
+  {
+    "index": 99,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 66.75269543783796,
+      "prix": 88.23,
+      "frais": 5.895485804284728,
+      "valeur_avant": 5895.485804284727,
+      "valeur_apres": 5889.590318480443,
+      "datetime": "2026-05-08 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0058335529742851175,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "740663caabf517aae293cdc9549832c80f425e67e0a0615261fb2944ccf98079",
+    "hash": "98234c21f5512a696bdc88694b33f6e628829f6063eb29d6360c2a95575c358e"
+  },
+  {
+    "index": 100,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 66.75269543783796,
+      "prix": 96.46,
+      "frais": 6.438965001933849,
+      "valeur_avant": 6438.965001933849,
+      "valeur_apres": 6432.526036931915,
+      "datetime": "2026-05-11 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0028277099120978828,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "98234c21f5512a696bdc88694b33f6e628829f6063eb29d6360c2a95575c358e",
+    "hash": "973e36d4a334e97db0ad6b34256542f8915e61e3b37c20d5cc80e8d357bd0413"
+  },
+  {
+    "index": 101,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 75.26462299010286,
+      "prix": 85.38,
+      "frais": 6.432526036931915,
+      "valeur_avant": 6432.526036931915,
+      "valeur_apres": 6426.0935108949825,
+      "datetime": "2026-05-24 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005273210861566726,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "973e36d4a334e97db0ad6b34256542f8915e61e3b37c20d5cc80e8d357bd0413",
+    "hash": "ba26070535464de55ba5405052b9243aa0677a1e815cfc764c4c467d20872039"
+  },
+  {
+    "index": 102,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 75.26462299010286,
+      "prix": 84.49,
+      "frais": 6.35910799643379,
+      "valeur_avant": 6359.1079964337905,
+      "valeur_apres": 6352.748888437357,
+      "datetime": "2026-05-26 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0011912086622716009,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "ba26070535464de55ba5405052b9243aa0677a1e815cfc764c4c467d20872039",
+    "hash": "859272c90341acf4b38f1a79dea7905c6f4c2728475943cbea1d969872dd0d51"
+  },
+  {
+    "index": 103,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 91.76396962910526,
+      "prix": 69.16,
+      "frais": 6.3527488884373575,
+      "valeur_avant": 6352.748888437357,
+      "valeur_apres": 6346.39613954892,
+      "datetime": "2026-06-04 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.011838459260119439,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "859272c90341acf4b38f1a79dea7905c6f4c2728475943cbea1d969872dd0d51",
+    "hash": "95a70624d50d8cd8f7e555185831fea591098cc6d46ee3d4277744ddc69f749f"
+  },
+  {
+    "index": 104,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 91.76396962910526,
+      "prix": 69.09,
+      "frais": 6.339972661674883,
+      "valeur_avant": 6339.972661674883,
+      "valeur_apres": 6333.632689013209,
+      "datetime": "2026-06-04 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.001915607477494944,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "95a70624d50d8cd8f7e555185831fea591098cc6d46ee3d4277744ddc69f749f",
+    "hash": "2623cb4f84d63cb3c9acb821c3c568c9a88657052dbbfbf4caf02eccaa507fd4"
+  },
+  {
+    "index": 105,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 94.29655821645598,
+      "prix": 67.1,
+      "frais": 6.333632689013209,
+      "valeur_avant": 6333.632689013209,
+      "valeur_apres": 6327.299056324196,
+      "datetime": "2026-06-05 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004616688619729946,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "2623cb4f84d63cb3c9acb821c3c568c9a88657052dbbfbf4caf02eccaa507fd4",
+    "hash": "c5e974ad44e3d6ddfb8268c49d977e0fcc88a34f58866bbf6380126a141e29d3"
+  },
+  {
+    "index": 106,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 94.29655821645598,
+      "prix": 62.21,
+      "frais": 5.866188886645727,
+      "valeur_avant": 5866.188886645727,
+      "valeur_apres": 5860.322697759081,
+      "datetime": "2026-06-07 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.001550783081486044,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "c5e974ad44e3d6ddfb8268c49d977e0fcc88a34f58866bbf6380126a141e29d3",
+    "hash": "ec787e413310f4d335026b5fbace3c80c4da7f49cbe29416292388950ac406db"
+  },
+  {
+    "index": 107,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 91.56181381078076,
+      "prix": 63.94,
+      "frais": 5.860322697759082,
+      "valeur_avant": 5860.322697759081,
+      "valeur_apres": 5854.462375061322,
+      "datetime": "2026-06-07 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004351600297862601,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "ec787e413310f4d335026b5fbace3c80c4da7f49cbe29416292388950ac406db",
+    "hash": "08ed54675411b3abeb4fd69228b046cac577803663535d8eaff0596843a7d857"
+  },
+  {
+    "index": 108,
+    "timestamp": "2026-11-28T15:09:38.025496+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 91.56181381078076,
+      "prix": 66.5,
+      "frais": 6.088860618416921,
+      "valeur_avant": 6088.86061841692,
+      "valeur_apres": 6082.771757798503,
+      "datetime": "2026-06-08 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0030228285236810924,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "08ed54675411b3abeb4fd69228b046cac577803663535d8eaff0596843a7d857",
+    "hash": "9b56876b43211deca1aea550b38fe7be138ae346bb5baff9d016091e3f6d5a6a"
+  },
+  {
+    "index": 109,
+    "timestamp": "2026-11-28T15:09:38.040887+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 91.55776685310688,
+      "prix": 66.37,
+      "frais": 6.082771757798503,
+      "valeur_avant": 6082.771757798503,
+      "valeur_apres": 6076.688986040705,
+      "datetime": "2026-06-08 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0083735955692107,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "9b56876b43211deca1aea550b38fe7be138ae346bb5baff9d016091e3f6d5a6a",
+    "hash": "cc769aac33c6d985fb58fad3ff9e8b3cfaac3445ff4380ea862be64529fdc501"
+  },
+  {
+    "index": 110,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 91.55776685310688,
+      "prix": 67.43,
+      "frais": 6.173740218904999,
+      "valeur_avant": 6173.740218904998,
+      "valeur_apres": 6167.566478686093,
+      "datetime": "2026-06-14 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003339274598793464,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "cc769aac33c6d985fb58fad3ff9e8b3cfaac3445ff4380ea862be64529fdc501",
+    "hash": "33d6fc56235a858e7fa7623522d7eee99c3e4379639ad0f15595421f2efb0adf"
+  },
+  {
+    "index": 111,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 86.42725364297105,
+      "prix": 71.29,
+      "frais": 6.167566478686093,
+      "valeur_avant": 6167.566478686093,
+      "valeur_apres": 6161.398912207407,
+      "datetime": "2026-06-15 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.006773859002765562,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "33d6fc56235a858e7fa7623522d7eee99c3e4379639ad0f15595421f2efb0adf",
+    "hash": "2aeca31a86c114b10411288c004ba5af8ae9970cbe1f034aa9f9c8bcd10dba8e"
+  },
+  {
+    "index": 112,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 86.42725364297105,
+      "prix": 71.24,
+      "frais": 6.157077549525257,
+      "valeur_avant": 6157.077549525257,
+      "valeur_apres": 6150.920471975732,
+      "datetime": "2026-06-15 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0011729787376658337,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "2aeca31a86c114b10411288c004ba5af8ae9970cbe1f034aa9f9c8bcd10dba8e",
+    "hash": "bd6375d19240d675dd8a49172845baa8795df80ea01319e0cbf0954a077d996a"
+  },
+  {
+    "index": 113,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 81.65806712961802,
+      "prix": 75.25,
+      "frais": 6.1509204719757316,
+      "valeur_avant": 6150.920471975732,
+      "valeur_apres": 6144.769551503756,
+      "datetime": "2026-06-15 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.00898513522403384,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "bd6375d19240d675dd8a49172845baa8795df80ea01319e0cbf0954a077d996a",
+    "hash": "18073a58774cdb5e8a3eeac1931acd6d4c0ec7e40d1567af4f8ac817e7f28c66"
+  },
+  {
+    "index": 114,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 81.65806712961802,
+      "prix": 73.75,
+      "frais": 6.022282450809329,
+      "valeur_avant": 6022.282450809329,
+      "valeur_apres": 6016.26016835852,
+      "datetime": "2026-06-16 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0033007563766460687,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "18073a58774cdb5e8a3eeac1931acd6d4c0ec7e40d1567af4f8ac817e7f28c66",
+    "hash": "36de0ca2705aa7cc28cefaafa8e6ae2480e88e6b4cb99b7c7afa5ef8577487ff"
+  },
+  {
+    "index": 115,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 80.7285951402305,
+      "prix": 74.45,
+      "frais": 6.01626016835852,
+      "valeur_avant": 6016.26016835852,
+      "valeur_apres": 6010.24390819016,
+      "datetime": "2026-06-16 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005506988730586842,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "36de0ca2705aa7cc28cefaafa8e6ae2480e88e6b4cb99b7c7afa5ef8577487ff",
+    "hash": "2fbf5a580f09d4ed2305736bf5c86b6510e4d02e2ca456893c4a0c7f8d77161f"
+  },
+  {
+    "index": 116,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 80.7285951402305,
+      "prix": 73.29,
+      "frais": 5.916598737827494,
+      "valeur_avant": 5916.598737827494,
+      "valeur_apres": 5910.682139089667,
+      "datetime": "2026-06-16 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0036887825623614905,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "2fbf5a580f09d4ed2305736bf5c86b6510e4d02e2ca456893c4a0c7f8d77161f",
+    "hash": "69927b82046930a035daa52bdd938e93b8514dce1dd283244d944587b49c0882"
+  },
+  {
+    "index": 117,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 80.3042493805328,
+      "prix": 73.53,
+      "frais": 5.910682139089666,
+      "valeur_avant": 5910.682139089667,
+      "valeur_apres": 5904.771456950576,
+      "datetime": "2026-06-17 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004106156212381451,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "69927b82046930a035daa52bdd938e93b8514dce1dd283244d944587b49c0882",
+    "hash": "d6641fdc9393b9bacc609e1c7c1a8fff9594004f752815f311dcf24584c3acf1"
+  },
+  {
+    "index": 118,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 80.3042493805328,
+      "prix": 73.8,
+      "frais": 5.92645360428332,
+      "valeur_avant": 5926.45360428332,
+      "valeur_apres": 5920.527150679037,
+      "datetime": "2026-06-17 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0005667298856420078,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "d6641fdc9393b9bacc609e1c7c1a8fff9594004f752815f311dcf24584c3acf1",
+    "hash": "25a21108efdb68e2421c58a976d21de54ea5279f98888cfa0ceb8f8e103af2d3"
+  },
+  {
+    "index": 119,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 80.77856628692103,
+      "prix": 73.22,
+      "frais": 5.920527150679037,
+      "valeur_avant": 5920.527150679037,
+      "valeur_apres": 5914.606623528358,
+      "datetime": "2026-06-21 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0044398674812332695,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "25a21108efdb68e2421c58a976d21de54ea5279f98888cfa0ceb8f8e103af2d3",
+    "hash": "c2ba83487c78b1cb3060ff2862c97bf12cccc226442359d7dfa6778fa23e78f2"
+  },
+  {
+    "index": 120,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 80.77856628692103,
+      "prix": 73.63,
+      "frais": 5.947725835705995,
+      "valeur_avant": 5947.725835705995,
+      "valeur_apres": 5941.77810987029,
+      "datetime": "2026-06-21 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0015592637561316282,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "c2ba83487c78b1cb3060ff2862c97bf12cccc226442359d7dfa6778fa23e78f2",
+    "hash": "4e72c6cdcf9ebd7eca6b35ef6c8dba9bd156f1930f43f59131b193c360314862"
+  },
+  {
+    "index": 121,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 86.51561480484507,
+      "prix": 68.61,
+      "frais": 5.94177810987029,
+      "valeur_avant": 5941.77810987029,
+      "valeur_apres": 5935.836331760421,
+      "datetime": "2026-06-26 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004087504047913314,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "4e72c6cdcf9ebd7eca6b35ef6c8dba9bd156f1930f43f59131b193c360314862",
+    "hash": "4853407b91985a9167af5cbdc9dc726f79bfbf9dfb6399835249303c470e690b"
+  },
+  {
+    "index": 122,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 86.51561480484507,
+      "prix": 72.26,
+      "frais": 6.2516183257981055,
+      "valeur_avant": 6251.618325798106,
+      "valeur_apres": 6245.366707472307,
+      "datetime": "2026-06-27 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0014942299098348716,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "4853407b91985a9167af5cbdc9dc726f79bfbf9dfb6399835249303c470e690b",
+    "hash": "b1ed9bac795adccb3b4a254fb202ee158c83c7ff45adf5602c7396b739b54b3e"
+  },
+  {
+    "index": 123,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 86.28296695844053,
+      "prix": 72.31,
+      "frais": 6.245366707472307,
+      "valeur_avant": 6245.366707472307,
+      "valeur_apres": 6239.121340764835,
+      "datetime": "2026-06-27 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005563098754512551,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "b1ed9bac795adccb3b4a254fb202ee158c83c7ff45adf5602c7396b739b54b3e",
+    "hash": "c497201d33119625515b5158b95900b206f8ee001ca47d4e874e0fce48ad1967"
+  },
+  {
+    "index": 124,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 86.28296695844053,
+      "prix": 75.17,
+      "frais": 6.485890626265975,
+      "valeur_avant": 6485.890626265975,
+      "valeur_apres": 6479.404735639709,
+      "datetime": "2026-06-30 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0026876425700477213,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "c497201d33119625515b5158b95900b206f8ee001ca47d4e874e0fce48ad1967",
+    "hash": "8483411d069db5bace3616490b4f99f612dd3d7b8987be5c64329f824703b0ea"
+  },
+  {
+    "index": 125,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 87.2832434048553,
+      "prix": 74.16,
+      "frais": 6.479404735639709,
+      "valeur_avant": 6479.404735639709,
+      "valeur_apres": 6472.925330904069,
+      "datetime": "2026-06-30 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004246276999383426,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "8483411d069db5bace3616490b4f99f612dd3d7b8987be5c64329f824703b0ea",
+    "hash": "99bd8e3d77353e6dcf62db19626d3309d3b2afad96147f382cce6418886606cd"
+  },
+  {
+    "index": 126,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 87.2832434048553,
+      "prix": 73.14,
+      "frais": 6.383896422631117,
+      "valeur_avant": 6383.896422631116,
+      "valeur_apres": 6377.512526208485,
+      "datetime": "2026-06-30 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003055808141551199,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "99bd8e3d77353e6dcf62db19626d3309d3b2afad96147f382cce6418886606cd",
+    "hash": "61a6daa4f3ebb48dde660d1a0dbe230bcbd7432a2c2ecd1eac5a28ea8614f59f"
+  },
+  {
+    "index": 127,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 82.28251341446824,
+      "prix": 77.43,
+      "frais": 6.377512526208485,
+      "valeur_avant": 6377.512526208485,
+      "valeur_apres": 6371.135013682277,
+      "datetime": "2026-07-01 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005172115034033055,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "61a6daa4f3ebb48dde660d1a0dbe230bcbd7432a2c2ecd1eac5a28ea8614f59f",
+    "hash": "c32cff59d8f4530fe9f60d99b30f0afefa4f50a8e53f8136caa6caf75ed98cfc"
+  },
+  {
+    "index": 128,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 82.28251341446824,
+      "prix": 77.01,
+      "frais": 6.3365763580482,
+      "valeur_avant": 6336.5763580482,
+      "valeur_apres": 6330.239781690152,
+      "datetime": "2026-07-01 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0008579454897518946,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "c32cff59d8f4530fe9f60d99b30f0afefa4f50a8e53f8136caa6caf75ed98cfc",
+    "hash": "c7b5309a2470fce79e64c77321e3154c06ceb4773822df89ba65f5e3322a4d16"
+  },
+  {
+    "index": 129,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.77442687760667,
+      "prix": 82.37,
+      "frais": 6.330239781690152,
+      "valeur_avant": 6330.239781690152,
+      "valeur_apres": 6323.9095419084615,
+      "datetime": "2026-07-02 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.01355612953565351,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "c7b5309a2470fce79e64c77321e3154c06ceb4773822df89ba65f5e3322a4d16",
+    "hash": "82d6f90972efe3ebf6a1eb932ce5b8875c145eb2f399d52f4b7e3f247211cc49"
+  },
+  {
+    "index": 130,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.77442687760667,
+      "prix": 80.72,
+      "frais": 6.1972317375604105,
+      "valeur_avant": 6197.231737560411,
+      "valeur_apres": 6191.03450582285,
+      "datetime": "2026-07-03 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0031330921398936306,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "82d6f90972efe3ebf6a1eb932ce5b8875c145eb2f399d52f4b7e3f247211cc49",
+    "hash": "6b9355127e3d8918cfe2127992a7f973f0ee771e63a702729f9e0bf1646b92fe"
+  },
+  {
+    "index": 131,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.15864390243847,
+      "prix": 81.21,
+      "frais": 6.19103450582285,
+      "valeur_avant": 6191.03450582285,
+      "valeur_apres": 6184.843471317027,
+      "datetime": "2026-07-03 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004004146872060281,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "6b9355127e3d8918cfe2127992a7f973f0ee771e63a702729f9e0bf1646b92fe",
+    "hash": "788d25fea458ca13887a0a712da29339189c1bc82be1d0540a7b82b35a59eb8e"
+  },
+  {
+    "index": 132,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.15864390243847,
+      "prix": 82.35,
+      "frais": 6.2716643253658075,
+      "valeur_avant": 6271.664325365808,
+      "valeur_apres": 6265.392661040441,
+      "datetime": "2026-07-04 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003930775118419779,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "788d25fea458ca13887a0a712da29339189c1bc82be1d0540a7b82b35a59eb8e",
+    "hash": "3889ff8ec4acc0dcc85997dcb8e0fe1d3cf1309f0603335d9ee70dd79c5d7b14"
+  },
+  {
+    "index": 133,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.4987444192056,
+      "prix": 81.82,
+      "frais": 6.265392661040441,
+      "valeur_avant": 6265.392661040441,
+      "valeur_apres": 6259.127268379401,
+      "datetime": "2026-07-04 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.00506067909290525,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "3889ff8ec4acc0dcc85997dcb8e0fe1d3cf1309f0603335d9ee70dd79c5d7b14",
+    "hash": "f0567e9a2636a40deeccd8cb4f8674f92637050c5648238375d8c0c0f7f99267"
+  },
+  {
+    "index": 134,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.4987444192056,
+      "prix": 81.36,
+      "frais": 6.223937845946567,
+      "valeur_avant": 6223.937845946567,
+      "valeur_apres": 6217.713908100621,
+      "datetime": "2026-07-05 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0025052302483281057,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "f0567e9a2636a40deeccd8cb4f8674f92637050c5648238375d8c0c0f7f99267",
+    "hash": "183c6bd7f1b7c3af68e3c7a58bce2d4ace9b4cc8e83e74b198eb2bba60e2b39a"
+  },
+  {
+    "index": 135,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.84642081148732,
+      "prix": 80.83,
+      "frais": 6.217713908100621,
+      "valeur_avant": 6217.713908100621,
+      "valeur_apres": 6211.49619419252,
+      "datetime": "2026-07-06 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.00695563567596105,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "183c6bd7f1b7c3af68e3c7a58bce2d4ace9b4cc8e83e74b198eb2bba60e2b39a",
+    "hash": "2c44eaa6516e37ea6c45f1169365053b858003625a1de21f86543a478e94edac"
+  },
+  {
+    "index": 136,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.84642081148732,
+      "prix": 81.5,
+      "frais": 6.262983296136216,
+      "valeur_avant": 6262.983296136216,
+      "valeur_apres": 6256.72031284008,
+      "datetime": "2026-07-06 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0005508973135275918,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "2c44eaa6516e37ea6c45f1169365053b858003625a1de21f86543a478e94edac",
+    "hash": "b9bff14d0c17d3606b79702e00b90e5915a73590f9e381f5193808b497ed2338"
+  },
+  {
+    "index": 137,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 80.88074006893426,
+      "prix": 77.28,
+      "frais": 6.25672031284008,
+      "valeur_avant": 6256.72031284008,
+      "valeur_apres": 6250.46359252724,
+      "datetime": "2026-07-16 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004374198976133715,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "b9bff14d0c17d3606b79702e00b90e5915a73590f9e381f5193808b497ed2338",
+    "hash": "4c2e7894edfb96c9ce5d08e828ece05a46efa03a414d9b13a837ba93e95b40bc"
+  },
+  {
+    "index": 138,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 80.88074006893426,
+      "prix": 76.95,
+      "frais": 6.223772948304491,
+      "valeur_avant": 6223.772948304491,
+      "valeur_apres": 6217.549175356186,
+      "datetime": "2026-07-16 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0034677210041334336,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "4c2e7894edfb96c9ce5d08e828ece05a46efa03a414d9b13a837ba93e95b40bc",
+    "hash": "b79cfa41bd6ac9a8e47fe6d895c0eddcbed178392fc7db0f10f400c3b51a7f7d"
+  },
+  {
+    "index": 139,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 81.18326527487687,
+      "prix": 76.51,
+      "frais": 6.2175491753561865,
+      "valeur_avant": 6217.549175356186,
+      "valeur_apres": 6211.33162618083,
+      "datetime": "2026-07-27 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005464429476249463,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "b79cfa41bd6ac9a8e47fe6d895c0eddcbed178392fc7db0f10f400c3b51a7f7d",
+    "hash": "84a8336c9e4fb6e86cb77d317308dde6af3dfd882c38c321667946566de8ecd1"
+  },
+  {
+    "index": 140,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 81.18326527487687,
+      "prix": 75.29,
+      "frais": 6.11228804254548,
+      "valeur_avant": 6112.2880425454805,
+      "valeur_apres": 6106.175754502935,
+      "datetime": "2026-07-27 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0026073845828241053,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "84a8336c9e4fb6e86cb77d317308dde6af3dfd882c38c321667946566de8ecd1",
+    "hash": "77bca7e1252bf166d150baba2d98eff67c25f93e71022a9cffbcba605d9c3222"
+  },
+  {
+    "index": 141,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 80.28520108908175,
+      "prix": 75.98,
+      "frais": 6.106175754502935,
+      "valeur_avant": 6106.175754502935,
+      "valeur_apres": 6100.069578748432,
+      "datetime": "2026-07-27 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004787730527951001,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "77bca7e1252bf166d150baba2d98eff67c25f93e71022a9cffbcba605d9c3222",
+    "hash": "df7c2f6ab852f5f48b14584a4b62137d7ded9007c83eb89115458c70b8e2dd50"
+  },
+  {
+    "index": 142,
+    "timestamp": "2026-11-28T15:09:38.042368+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 80.28520108908175,
+      "prix": 74.21,
+      "frais": 5.957964772820756,
+      "valeur_avant": 5957.9647728207565,
+      "valeur_apres": 5952.006808047936,
+      "datetime": "2026-07-28 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0010853987920436143,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "df7c2f6ab852f5f48b14584a4b62137d7ded9007c83eb89115458c70b8e2dd50",
+    "hash": "57246b851ec4edd6ac08df259240e229b4bc1c4d0357aef49bdad8b98c4f39eb"
+  },
+  {
+    "index": 143,
+    "timestamp": "2026-11-28T15:09:38.057699+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 81.56453773991615,
+      "prix": 72.9,
+      "frais": 5.952006808047936,
+      "valeur_avant": 5952.006808047936,
+      "valeur_apres": 5946.054801239888,
+      "datetime": "2026-08-03 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004012033466477593,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "57246b851ec4edd6ac08df259240e229b4bc1c4d0357aef49bdad8b98c4f39eb",
+    "hash": "ccf09b223f52e2b1d28bbc0672d7e0eb50eaedc023369e25d639572a2b095418"
+  },
+  {
+    "index": 144,
+    "timestamp": "2026-11-28T15:09:38.057699+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 81.56453773991615,
+      "prix": 72.52,
+      "frais": 5.915060276898719,
+      "valeur_avant": 5915.060276898718,
+      "valeur_apres": 5909.14521662182,
+      "datetime": "2026-08-03 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0037520834066095913,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "ccf09b223f52e2b1d28bbc0672d7e0eb50eaedc023369e25d639572a2b095418",
+    "hash": "8d4a6a36881c4fd1def4d66f3978288d41b5f9535e64507d824fbe34ed331d3c"
+  },
+  {
+    "index": 145,
+    "timestamp": "2026-11-28T15:09:38.057699+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 80.2506263105655,
+      "prix": 73.56,
+      "frais": 5.90914521662182,
+      "valeur_avant": 5909.14521662182,
+      "valeur_apres": 5903.236071405198,
+      "datetime": "2026-08-04 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004073572359328138,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "8d4a6a36881c4fd1def4d66f3978288d41b5f9535e64507d824fbe34ed331d3c",
+    "hash": "404caeb68e8d3e7c482fe2fad7cc3091a8f883a0537dd876d7d241b0f740614b"
+  },
+  {
+    "index": 146,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 80.2506263105655,
+      "prix": 73.79,
+      "frais": 5.9216937154566285,
+      "valeur_avant": 5921.6937154566285,
+      "valeur_apres": 5915.772021741172,
+      "datetime": "2026-08-05 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003385760572507222,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "404caeb68e8d3e7c482fe2fad7cc3091a8f883a0537dd876d7d241b0f740614b",
+    "hash": "326690aeb3f9e4520935debc283f78998663c4d54732b08b95b83788d5dbb964"
+  },
+  {
+    "index": 147,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 77.35413939423339,
+      "prix": 76.4,
+      "frais": 5.915772021741172,
+      "valeur_avant": 5915.772021741172,
+      "valeur_apres": 5909.856249719431,
+      "datetime": "2026-08-08 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0041780156718298645,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "326690aeb3f9e4520935debc283f78998663c4d54732b08b95b83788d5dbb964",
+    "hash": "17ba282339793d16a7ebeb48fd396ce1e8aa04b1b3fe0e5284b0a9e525652806"
+  },
+  {
+    "index": 148,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 77.35413939423339,
+      "prix": 76.15,
+      "frais": 5.890517714870873,
+      "valeur_avant": 5890.517714870873,
+      "valeur_apres": 5884.627197156002,
+      "datetime": "2026-08-08 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0015112904786893618,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "17ba282339793d16a7ebeb48fd396ce1e8aa04b1b3fe0e5284b0a9e525652806",
+    "hash": "69c0267d4478c357ef47b0bd7f6b247b5a28a8fee9db054ffa9d460144197a20"
+  },
+  {
+    "index": 149,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 77.37223703552047,
+      "prix": 75.98,
+      "frais": 5.884627197156002,
+      "valeur_avant": 5884.627197156002,
+      "valeur_apres": 5878.742569958846,
+      "datetime": "2026-08-09 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.00624521469507989,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "69c0267d4478c357ef47b0bd7f6b247b5a28a8fee9db054ffa9d460144197a20",
+    "hash": "96aea05d284497a7c2fedd77cefafc0a9502fe9b4d72bf24a746072ded1380b4"
+  },
+  {
+    "index": 150,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 77.37223703552047,
+      "prix": 77.22,
+      "frais": 5.97468414388289,
+      "valeur_avant": 5974.684143882891,
+      "valeur_apres": 5968.709459739008,
+      "datetime": "2026-08-09 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.001241283365527578,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "96aea05d284497a7c2fedd77cefafc0a9502fe9b4d72bf24a746072ded1380b4",
+    "hash": "7f1e0ae6a5cca45c3e233d7276d448a03e6336475b7dd6b1328d0171ea9d5b66"
+  },
+  {
+    "index": 151,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 72.86741720981631,
+      "prix": 81.83,
+      "frais": 5.968709459739008,
+      "valeur_avant": 5968.709459739008,
+      "valeur_apres": 5962.7407502792685,
+      "datetime": "2026-08-19 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.016169122510363388,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "7f1e0ae6a5cca45c3e233d7276d448a03e6336475b7dd6b1328d0171ea9d5b66",
+    "hash": "d81b3e746a86e6b902833c5b5a367558dc8d754e32fd085e4174592b3d72242c"
+  },
+  {
+    "index": 152,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 72.86741720981631,
+      "prix": 91.37,
+      "frais": 6.657895910460917,
+      "valeur_avant": 6657.895910460917,
+      "valeur_apres": 6651.238014550456,
+      "datetime": "2026-08-21 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0016731173390380476,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "d81b3e746a86e6b902833c5b5a367558dc8d754e32fd085e4174592b3d72242c",
+    "hash": "e9576e294d1b80bd7d94773b82353f55b4dd97fbccc05598844bd2aaa3323b4c"
+  },
+  {
+    "index": 153,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 70.34286233893611,
+      "prix": 94.46,
+      "frais": 6.651238014550456,
+      "valeur_avant": 6651.238014550456,
+      "valeur_apres": 6644.586776535905,
+      "datetime": "2026-08-22 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.011582788507851594,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "e9576e294d1b80bd7d94773b82353f55b4dd97fbccc05598844bd2aaa3323b4c",
+    "hash": "7bd35262d9a92781bef60f3522d9a8318cec660bb1cbcc8ed84f47266976a8b2"
+  },
+  {
+    "index": 154,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 70.34286233893611,
+      "prix": 103.4,
+      "frais": 7.273451965845995,
+      "valeur_avant": 7273.451965845995,
+      "valeur_apres": 7266.178513880149,
+      "datetime": "2026-08-28 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003162194895599351,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "7bd35262d9a92781bef60f3522d9a8318cec660bb1cbcc8ed84f47266976a8b2",
+    "hash": "d0cd3195f383bec71cb989cf9ca4366744c1c8659a9abe88de2ca30cfb5163bb"
+  },
+  {
+    "index": 155,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 69.70340249055376,
+      "prix": 104.14,
+      "frais": 7.266178513880149,
+      "valeur_avant": 7266.178513880149,
+      "valeur_apres": 7258.912335366268,
+      "datetime": "2026-08-29 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.010312736529027575,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "d0cd3195f383bec71cb989cf9ca4366744c1c8659a9abe88de2ca30cfb5163bb",
+    "hash": "171c2a02274bab57991a0468047f9ab2ef0f6bc71410a0afac64c3d66989bad9"
+  },
+  {
+    "index": 156,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 69.70340249055376,
+      "prix": 105.36,
+      "frais": 7.3439504864047445,
+      "valeur_avant": 7343.950486404744,
+      "valeur_apres": 7336.606535918339,
+      "datetime": "2026-08-29 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.002827047293667514,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "171c2a02274bab57991a0468047f9ab2ef0f6bc71410a0afac64c3d66989bad9",
+    "hash": "0a4f353c4a73e97931fb0caec2bf4ce0e8d2b35029a1cff8927592a834b3f8d4"
+  },
+  {
+    "index": 157,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 69.7560667115487,
+      "prix": 105.07,
+      "frais": 7.33660653591834,
+      "valeur_avant": 7336.606535918339,
+      "valeur_apres": 7329.269929382422,
+      "datetime": "2026-08-30 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005211042011089699,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "0a4f353c4a73e97931fb0caec2bf4ce0e8d2b35029a1cff8927592a834b3f8d4",
+    "hash": "9e50cca8216e1e85b154ac4b47d32d819ee12964e4988bd4796772519dfe47b5"
+  },
+  {
+    "index": 158,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 69.7560667115487,
+      "prix": 105.11,
+      "frais": 7.332060172050884,
+      "valeur_avant": 7332.060172050884,
+      "valeur_apres": 7324.728111878833,
+      "datetime": "2026-08-30 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0008075092907801713,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "9e50cca8216e1e85b154ac4b47d32d819ee12964e4988bd4796772519dfe47b5",
+    "hash": "8a1952fc230e96727c2bc0161b3d666dd304da13d77c44be75cbdbe2329fc2d1"
+  },
+  {
+    "index": 159,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 69.57690770910862,
+      "prix": 105.17,
+      "frais": 7.324728111878834,
+      "valeur_avant": 7324.728111878833,
+      "valeur_apres": 7317.403383766954,
+      "datetime": "2026-09-03 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.008249895743653767,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "8a1952fc230e96727c2bc0161b3d666dd304da13d77c44be75cbdbe2329fc2d1",
+    "hash": "96f6e966f0b2b0931a5f47e67c776b43ada8964cd99889f2b3250ed3157741df"
+  },
+  {
+    "index": 160,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 69.57690770910862,
+      "prix": 103.72,
+      "frais": 7.216516867588746,
+      "valeur_avant": 7216.516867588746,
+      "valeur_apres": 7209.300350721158,
+      "datetime": "2026-09-04 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0019485058145008323,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "96f6e966f0b2b0931a5f47e67c776b43ada8964cd99889f2b3250ed3157741df",
+    "hash": "be183afd982d5fbc19baa1681f981a920a9473606d182e65bdfcb9521c67fa49"
+  },
+  {
+    "index": 161,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 67.65067678349085,
+      "prix": 106.46,
+      "frais": 7.209300350721158,
+      "valeur_avant": 7209.300350721158,
+      "valeur_apres": 7202.091050370435,
+      "datetime": "2026-09-06 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005177122281671353,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "be183afd982d5fbc19baa1681f981a920a9473606d182e65bdfcb9521c67fa49",
+    "hash": "adef32fe0f9f0a09ceac150376476a749de653f8a9d4c35c3147025b88d58366"
+  },
+  {
+    "index": 162,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 67.65067678349085,
+      "prix": 106.55,
+      "frais": 7.20817961128095,
+      "valeur_avant": 7208.17961128095,
+      "valeur_apres": 7200.971431669669,
+      "datetime": "2026-09-07 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003808542554734423,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "adef32fe0f9f0a09ceac150376476a749de653f8a9d4c35c3147025b88d58366",
+    "hash": "99968ee60c5826c4d0b0b75109a5af72316a4397ed1966a76447f3f69c0f9f5a"
+  },
+  {
+    "index": 163,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 70.80482736454724,
+      "prix": 101.6,
+      "frais": 7.200971431669669,
+      "valeur_avant": 7200.971431669669,
+      "valeur_apres": 7193.770460237999,
+      "datetime": "2026-09-11 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004276106210545294,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "99968ee60c5826c4d0b0b75109a5af72316a4397ed1966a76447f3f69c0f9f5a",
+    "hash": "2534af7b826a422c41091766217a0da98cb3266becc1c9e01a405a5d721a77d2"
+  },
+  {
+    "index": 164,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 70.80482736454724,
+      "prix": 102.45,
+      "frais": 7.2539545634978655,
+      "valeur_avant": 7253.954563497865,
+      "valeur_apres": 7246.700608934367,
+      "datetime": "2026-09-12 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.002011586940613695,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "2534af7b826a422c41091766217a0da98cb3266becc1c9e01a405a5d721a77d2",
+    "hash": "81c6f1025d3e00316cda77945d1b96a9b7cba7d411c470bc0f8183de77837ecd"
+  },
+  {
+    "index": 165,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 69.21084042376131,
+      "prix": 104.6,
+      "frais": 7.246700608934367,
+      "valeur_avant": 7246.700608934367,
+      "valeur_apres": 7239.453908325433,
+      "datetime": "2026-09-18 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.006642190930781601,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "81c6f1025d3e00316cda77945d1b96a9b7cba7d411c470bc0f8183de77837ecd",
+    "hash": "f90b1116f8b225c3fa6b226437b62eef982c0c34dec58ca33105079e9b2f98f1"
+  },
+  {
+    "index": 166,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 69.21084042376131,
+      "prix": 111.58,
+      "frais": 7.722545574483287,
+      "valeur_avant": 7722.545574483287,
+      "valeur_apres": 7714.823028908804,
+      "datetime": "2026-09-21 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003579315176958857,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "f90b1116f8b225c3fa6b226437b62eef982c0c34dec58ca33105079e9b2f98f1",
+    "hash": "ab75e050b99723f6cfea33b98dbb0d34cc580144458c4505bd6c4e8a4c29033b"
+  },
+  {
+    "index": 167,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 68.74594778235569,
+      "prix": 112.11,
+      "frais": 7.714823028908804,
+      "valeur_avant": 7714.823028908804,
+      "valeur_apres": 7707.108205879896,
+      "datetime": "2026-09-21 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004332256318184864,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "ab75e050b99723f6cfea33b98dbb0d34cc580144458c4505bd6c4e8a4c29033b",
+    "hash": "55fb8c31de93bccd0906f317b156028146c38313c7debf8654cb36348e870f05"
+  },
+  {
+    "index": 168,
+    "timestamp": "2026-11-28T15:09:38.059579+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 68.74594778235569,
+      "prix": 119.12,
+      "frais": 8.18901729983421,
+      "valeur_avant": 8189.01729983421,
+      "valeur_apres": 8180.828282534375,
+      "datetime": "2026-09-23 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0034436323004001547,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "55fb8c31de93bccd0906f317b156028146c38313c7debf8654cb36348e870f05",
+    "hash": "92b208b910ffa0337683c7973b349b5c0a1c960f90341af8e391888faf4a77dc"
+  },
+  {
+    "index": 169,
+    "timestamp": "2026-11-28T15:09:38.075503+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 67.63756893364099,
+      "prix": 120.83,
+      "frais": 8.180828282534375,
+      "valeur_avant": 8180.828282534375,
+      "valeur_apres": 8172.647454251841,
+      "datetime": "2026-09-25 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.008967562721821459,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "92b208b910ffa0337683c7973b349b5c0a1c960f90341af8e391888faf4a77dc",
+    "hash": "ad78f159da0f28803020842a91e63e73b2b76ac590c1103ffa1fd939f9f268b1"
+  },
+  {
+    "index": 170,
+    "timestamp": "2026-11-28T15:09:38.075503+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 67.63756893364099,
+      "prix": 121.76,
+      "frais": 8.235550393360127,
+      "valeur_avant": 8235.550393360127,
+      "valeur_apres": 8227.314842966767,
+      "datetime": "2026-09-27 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0039449396389478145,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "ad78f159da0f28803020842a91e63e73b2b76ac590c1103ffa1fd939f9f268b1",
+    "hash": "702967fae2bb698a4e3018751bee09db6bd1141f4b0739dcf6aa3a7bf7d8fb0c"
+  },
+  {
+    "index": 171,
+    "timestamp": "2026-11-28T15:09:38.075503+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 69.6237825338738,
+      "prix": 118.05,
+      "frais": 8.227314842966768,
+      "valeur_avant": 8227.314842966767,
+      "valeur_apres": 8219.0875281238,
+      "datetime": "2026-09-28 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004269750220164673,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "702967fae2bb698a4e3018751bee09db6bd1141f4b0739dcf6aa3a7bf7d8fb0c",
+    "hash": "044301731a7b1a5b75706b09516d0aa7c7a4cd2ed716a390b1269238e4bcf643"
+  },
+  {
+    "index": 172,
+    "timestamp": "2026-11-28T15:09:38.075503+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 69.6237825338738,
+      "prix": 118.72,
+      "frais": 8.265735462421498,
+      "valeur_avant": 8265.735462421497,
+      "valeur_apres": 8257.469726959076,
+      "datetime": "2026-09-28 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.002750484925889746,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "044301731a7b1a5b75706b09516d0aa7c7a4cd2ed716a390b1269238e4bcf643",
+    "hash": "fe58551b846c67e4ca3687723be57b69d742bc39b62808ba03017a49c3332768"
+  },
+  {
+    "index": 173,
+    "timestamp": "2026-11-28T15:09:38.075503+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 67.77203629010941,
+      "prix": 121.72,
+      "frais": 8.257469726959076,
+      "valeur_avant": 8257.469726959076,
+      "valeur_apres": 8249.212257232117,
+      "datetime": "2026-10-02 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004434833016258399,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "fe58551b846c67e4ca3687723be57b69d742bc39b62808ba03017a49c3332768",
+    "hash": "9cb3f2f70b7b18e6b069f657f78b15c33a89e424ec69a6f79e65f92862163248"
+  },
+  {
+    "index": 174,
+    "timestamp": "2026-11-28T15:09:38.075503+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 67.77203629010941,
+      "prix": 121.82,
+      "frais": 8.255989460861128,
+      "valeur_avant": 8255.989460861128,
+      "valeur_apres": 8247.733471400268,
+      "datetime": "2026-10-02 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0006563155015392704,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "9cb3f2f70b7b18e6b069f657f78b15c33a89e424ec69a6f79e65f92862163248",
+    "hash": "ceeea3dbd7ea633d9118ced2e69529faeeab1d3f50478f99b2754ef26ff15db3"
+  },
+  {
+    "index": 175,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 68.6509393261862,
+      "prix": 120.02,
+      "frais": 8.247733471400268,
+      "valeur_avant": 8247.733471400268,
+      "valeur_apres": 8239.485737928868,
+      "datetime": "2026-10-06 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004585500521182125,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "ceeea3dbd7ea633d9118ced2e69529faeeab1d3f50478f99b2754ef26ff15db3",
+    "hash": "1ca100be3c2940e8e30f01c09f95ce4d177f695162a7e6e68e25be2566005f18"
+  },
+  {
+    "index": 176,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 68.6509393261862,
+      "prix": 120.33,
+      "frais": 8.260767529119986,
+      "valeur_avant": 8260.767529119987,
+      "valeur_apres": 8252.506761590867,
+      "datetime": "2026-10-06 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0030491559770626057,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "1ca100be3c2940e8e30f01c09f95ce4d177f695162a7e6e68e25be2566005f18",
+    "hash": "da8646b7edb9ad901f5c7a51563609f04aac4ea472d42a50e6f3405d2d9de407"
+  },
+  {
+    "index": 177,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 68.30368065310087,
+      "prix": 120.7,
+      "frais": 8.252506761590867,
+      "valeur_avant": 8252.506761590867,
+      "valeur_apres": 8244.254254829275,
+      "datetime": "2026-10-07 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004773447612008877,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "da8646b7edb9ad901f5c7a51563609f04aac4ea472d42a50e6f3405d2d9de407",
+    "hash": "abc4632c633ebaf1aed87ed7a35f085db2e94925201659421b9319cfa7499af4"
+  },
+  {
+    "index": 178,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 68.30368065310087,
+      "prix": 118.25,
+      "frais": 8.076910237229178,
+      "valeur_avant": 8076.910237229178,
+      "valeur_apres": 8068.833326991949,
+      "datetime": "2026-10-07 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": -0.0006611579850855946,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "abc4632c633ebaf1aed87ed7a35f085db2e94925201659421b9319cfa7499af4",
+    "hash": "95f2dcf393fac6d27d4ac99d8102de908f72715589478593b82204afc661c096"
+  },
+  {
+    "index": 179,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.52866698628081,
+      "prix": 105.33,
+      "frais": 8.06883332699195,
+      "valeur_avant": 8068.833326991949,
+      "valeur_apres": 8060.764493664958,
+      "datetime": "2026-10-16 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0043287043320470175,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "95f2dcf393fac6d27d4ac99d8102de908f72715589478593b82204afc661c096",
+    "hash": "dedd5b3eb2c8f36fb1611da43db23155cf3c631a6433424377315f99c83fc450"
+  },
+  {
+    "index": 180,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.52866698628081,
+      "prix": 102.22,
+      "frais": 7.822760339337625,
+      "valeur_avant": 7822.760339337625,
+      "valeur_apres": 7814.937578998287,
+      "datetime": "2026-10-18 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.00345355673103573,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "dedd5b3eb2c8f36fb1611da43db23155cf3c631a6433424377315f99c83fc450",
+    "hash": "04df8612b6645ea51596e80a1c77bc5596aebe3c0fe0eee57314efebc15b9f8d"
+  },
+  {
+    "index": 181,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 74.98917146690317,
+      "prix": 104.11,
+      "frais": 7.814937578998287,
+      "valeur_avant": 7814.937578998287,
+      "valeur_apres": 7807.12264141929,
+      "datetime": "2026-10-19 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004016897575668554,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "04df8612b6645ea51596e80a1c77bc5596aebe3c0fe0eee57314efebc15b9f8d",
+    "hash": "44210d7e311a62a26dc12495eec7ef087a27f0cf44b04e7ef70d6a6045c62b9b"
+  },
+  {
+    "index": 182,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 74.98917146690317,
+      "prix": 105.65,
+      "frais": 7.92260596547832,
+      "valeur_avant": 7922.60596547832,
+      "valeur_apres": 7914.683359512842,
+      "datetime": "2026-10-19 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.003852275123708398,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "44210d7e311a62a26dc12495eec7ef087a27f0cf44b04e7ef70d6a6045c62b9b",
+    "hash": "617a04cb40658f2d6f952ef389d33a00dd80cecc7949ba4bd842a1d8ec9ae62c"
+  },
+  {
+    "index": 183,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 76.00469745413177,
+      "prix": 104.03,
+      "frais": 7.914683359512842,
+      "valeur_avant": 7914.683359512842,
+      "valeur_apres": 7906.768676153329,
+      "datetime": "2026-10-19 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004672108560458382,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "617a04cb40658f2d6f952ef389d33a00dd80cecc7949ba4bd842a1d8ec9ae62c",
+    "hash": "a9bdc400247c3fc8421079b085c3fb804ba2f6d2712be8229efbc90c12194d09"
+  },
+  {
+    "index": 184,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 76.00469745413177,
+      "prix": 105.89,
+      "frais": 8.048137413418013,
+      "valeur_avant": 8048.137413418013,
+      "valeur_apres": 8040.089276004595,
+      "datetime": "2026-10-20 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0032135790001747867,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "a9bdc400247c3fc8421079b085c3fb804ba2f6d2712be8229efbc90c12194d09",
+    "hash": "65acc69d398667268b152256e2cfbc7b021468b8a6eac7066018ea1d0ce68147"
+  },
+  {
+    "index": 185,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 75.70263135465213,
+      "prix": 106.1,
+      "frais": 8.040089276004595,
+      "valeur_avant": 8040.089276004595,
+      "valeur_apres": 8032.04918672859,
+      "datetime": "2026-10-20 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.00404645622176186,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "65acc69d398667268b152256e2cfbc7b021468b8a6eac7066018ea1d0ce68147",
+    "hash": "61738e817fb3f88c5a636d514feb0d5f46d96b89c1e3ff06b3c4e4c85adcff7f"
+  },
+  {
+    "index": 186,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 75.70263135465213,
+      "prix": 108.3,
+      "frais": 8.198594975708826,
+      "valeur_avant": 8198.594975708826,
+      "valeur_apres": 8190.3963807331165,
+      "datetime": "2026-10-21 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0028125651963077473,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "61738e817fb3f88c5a636d514feb0d5f46d96b89c1e3ff06b3c4e4c85adcff7f",
+    "hash": "aa93ae53ff48286ea2fcfdb21e38b0981ee8a12a202224c8f869cd943cca1e6b"
+  },
+  {
+    "index": 187,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 85.24019152362104,
+      "prix": 95.99,
+      "frais": 8.190396380733116,
+      "valeur_avant": 8190.3963807331165,
+      "valeur_apres": 8182.205984352383,
+      "datetime": "2026-10-31 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004394276710462406,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "aa93ae53ff48286ea2fcfdb21e38b0981ee8a12a202224c8f869cd943cca1e6b",
+    "hash": "e950a42031f3a596fe3346c502286af09f7385c00acf00ab4d4465a073c3b925"
+  },
+  {
+    "index": 188,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 85.24019152362104,
+      "prix": 95.86,
+      "frais": 8.171124759454313,
+      "valeur_avant": 8171.124759454313,
+      "valeur_apres": 8162.953634694859,
+      "datetime": "2026-10-31 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0036280253019312335,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "e950a42031f3a596fe3346c502286af09f7385c00acf00ab4d4465a073c3b925",
+    "hash": "907b6df382461e756da86da10ea9a0657d1c77a9017a7255744bfaa974715f0a"
+  },
+  {
+    "index": 189,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 84.32210403329712,
+      "prix": 96.71,
+      "frais": 8.162953634694858,
+      "valeur_avant": 8162.953634694859,
+      "valeur_apres": 8154.790681060164,
+      "datetime": "2026-11-04 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.007878770039367723,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "907b6df382461e756da86da10ea9a0657d1c77a9017a7255744bfaa974715f0a",
+    "hash": "4838f01d575007ddc87b440be66bdeb2d1a5292627fb5a46c63b75e76ca13050"
+  },
+  {
+    "index": 190,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 84.32210403329712,
+      "prix": 90.12,
+      "frais": 7.599108015480737,
+      "valeur_avant": 7599.108015480737,
+      "valeur_apres": 7591.508907465256,
+      "datetime": "2026-11-05 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0016526818204485971,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "4838f01d575007ddc87b440be66bdeb2d1a5292627fb5a46c63b75e76ca13050",
+    "hash": "aa74cd909ccb4aec805765dfdd0d94ef7c663be441985c973a4489335a1c458e"
+  },
+  {
+    "index": 191,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 84.56642951112612,
+      "prix": 89.68,
+      "frais": 7.591508907465256,
+      "valeur_avant": 7591.508907465256,
+      "valeur_apres": 7583.917398557791,
+      "datetime": "2026-11-06 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004935245770438995,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "aa74cd909ccb4aec805765dfdd0d94ef7c663be441985c973a4489335a1c458e",
+    "hash": "bf2b93c49b0e75050cd41755c0f356dd6856166e2f9df2b7bfa099a008884143"
+  },
+  {
+    "index": 192,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 84.56642951112612,
+      "prix": 90.74,
+      "frais": 7.673557813839583,
+      "valeur_avant": 7673.557813839583,
+      "valeur_apres": 7665.8842560257435,
+      "datetime": "2026-11-06 16:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": -0.0021679790182190196,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "bf2b93c49b0e75050cd41755c0f356dd6856166e2f9df2b7bfa099a008884143",
+    "hash": "87dfc34e0ed7d92ca8448d41c5461b5ebc926fe1d69b35a418f202eec9726b7d"
+  },
+  {
+    "index": 193,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 85.03462549155805,
+      "prix": 90.06,
+      "frais": 7.665884256025744,
+      "valeur_avant": 7665.8842560257435,
+      "valeur_apres": 7658.218371769718,
+      "datetime": "2026-11-07 04:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.007127172692277388,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "87dfc34e0ed7d92ca8448d41c5461b5ebc926fe1d69b35a418f202eec9726b7d",
+    "hash": "3a7c66889ee714fce4891e294b22a8942d26d7da5a97181a9364c207c1a3fc0e"
+  },
+  {
+    "index": 194,
+    "timestamp": "2026-11-28T15:09:38.078304+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 85.03462549155805,
+      "prix": 89.82,
+      "frais": 7.637810061651743,
+      "valeur_avant": 7637.810061651743,
+      "valeur_apres": 7630.172251590091,
+      "datetime": "2026-11-08 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0031130037660606425,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "3a7c66889ee714fce4891e294b22a8942d26d7da5a97181a9364c207c1a3fc0e",
+    "hash": "d65b6890ae0525f8a3b7d8f2d8ade80c6e7fff04a4babd6a3146e0bd439e003b"
+  },
+  {
+    "index": 195,
+    "timestamp": "2026-11-28T15:09:38.090842+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 108.95571868694256,
+      "prix": 69.96,
+      "frais": 7.630172251590091,
+      "valeur_avant": 7630.172251590091,
+      "valeur_apres": 7622.542079338501,
+      "datetime": "2026-11-15 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005439238099239509,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "d65b6890ae0525f8a3b7d8f2d8ade80c6e7fff04a4babd6a3146e0bd439e003b",
+    "hash": "62629ca15b9406a3671ab4363014a0c75b7a643ecbada85d63c7095c66c19a1e"
+  },
+  {
+    "index": 196,
+    "timestamp": "2026-11-28T15:09:38.091454+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 108.95571868694256,
+      "prix": 72.32,
+      "frais": 7.879677575439685,
+      "valeur_avant": 7879.677575439685,
+      "valeur_apres": 7871.797897864245,
+      "datetime": "2026-11-15 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.002319603806589638,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "62629ca15b9406a3671ab4363014a0c75b7a643ecbada85d63c7095c66c19a1e",
+    "hash": "43f998f41e3782f981b1df00d4549ea33421a4ea185681797747a8bff36385fb"
+  },
+  {
+    "index": 197,
+    "timestamp": "2026-11-28T15:09:38.091454+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 107.97646711473817,
+      "prix": 72.83,
+      "frais": 7.871797897864245,
+      "valeur_avant": 7871.797897864245,
+      "valeur_apres": 7863.926099966381,
+      "datetime": "2026-11-17 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.005888927140402046,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "43f998f41e3782f981b1df00d4549ea33421a4ea185681797747a8bff36385fb",
+    "hash": "5b6b752ed983e7b0b31d8de6024d629617bb42ffac38880d45ad385ff68aa857"
+  },
+  {
+    "index": 198,
+    "timestamp": "2026-11-28T15:09:38.092493+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 107.97646711473817,
+      "prix": 74.94,
+      "frais": 8.09175644557848,
+      "valeur_avant": 8091.756445578479,
+      "valeur_apres": 8083.6646891329,
+      "datetime": "2026-11-19 08:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": -0.00044104396131575043,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "5b6b752ed983e7b0b31d8de6024d629617bb42ffac38880d45ad385ff68aa857",
+    "hash": "2ebd372196de359d180496366ddc7e6ab450e10312999c8da74a73b6e122be91"
+  },
+  {
+    "index": 199,
+    "timestamp": "2026-11-28T15:09:38.092493+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 109.76731037710708,
+      "prix": 73.57,
+      "frais": 8.0836646891329,
+      "valeur_avant": 8083.6646891329,
+      "valeur_apres": 8075.581024443767,
+      "datetime": "2026-11-19 20:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.004636108684234919,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "2ebd372196de359d180496366ddc7e6ab450e10312999c8da74a73b6e122be91",
+    "hash": "aaf65db672e2f43a5917d1c2ed1cd6c923895dadf0fb26d8a969d983c2ce19b2"
+  },
+  {
+    "index": 200,
+    "timestamp": "2026-11-28T15:09:38.092493+00:00",
+    "data": {
+      "action": "VENTE",
+      "quantite": 109.76731037710708,
+      "prix": 73.15,
+      "frais": 8.029478754085384,
+      "valeur_avant": 8029.478754085383,
+      "valeur_apres": 8021.449275331298,
+      "datetime": "2026-11-20 00:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0025520005194938776,
+      "signal": "SELL",
+      "raison": "signal de vente"
+    },
+    "previous_hash": "aaf65db672e2f43a5917d1c2ed1cd6c923895dadf0fb26d8a969d983c2ce19b2",
+    "hash": "6df9702ad59fe0e5de84461682073a8f10411927918b2f23239f1a2706c55e56"
+  },
+  {
+    "index": 201,
+    "timestamp": "2026-11-28T15:09:38.092493+00:00",
+    "data": {
+      "action": "ACHAT",
+      "quantite": 113.42431459385656,
+      "prix": 70.65,
+      "frais": 8.021449275331298,
+      "valeur_avant": 8021.449275331298,
+      "valeur_apres": 8013.427826055967,
+      "datetime": "2026-11-22 12:00:00+00:00",
+      "agent_id": "AGENT_4_EXECUTION",
+      "prevision": 0.0048600427849078455,
+      "signal": "BUY",
+      "raison": "achat valide"
+    },
+    "previous_hash": "6df9702ad59fe0e5de84461682073a8f10411927918b2f23239f1a2706c55e56",
+    "hash": "75871dc7f0bc1d54b0c7ae6f8d4f0ec754f0227e4937ab60087c72e9c7105362"
+  }
+]
